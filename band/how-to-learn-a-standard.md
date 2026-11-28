@@ -77,3 +77,40 @@ Discussed 2026-11-21. Start simple and add these one at a time when you're ready
   4. over an iReal Pro one-chord vamp or a cycle drill.
 - **BetterSax Chord Tone Zone** drills (single chord tones in simple rhythms over a blues and *There Will Never Be Another You*) are the same idea on other tunes. See [courses](../library/courses.md).
 - **Once chord tones are decent, work on articulation:** the Jazz Lesson Videos *(Bb) Articulation Masterclass* (see the [wishlist](../library/wishlist.md)).
+
+## Starting to improvise: chord tones and changes
+
+Summary from 2026-11-28, after checking every owned book and course for real "how to learn it" advice. Improvising means making up your own melody over the chords. The safest notes are the **chord tones** (root, 3rd, 5th, 7th), so learn those first; scales, licks and blues notes come later. There are two skills.
+
+**1. Knowing a chord's notes without them written out** (the root is free: it's the chord name)
+
+| Tone | Rule |
+|---|---|
+| ♭7 (m7, 7) | a whole step below the root (G7 → F) |
+| 7 (maj7) | a half step below the root (Cmaj7 → B) |
+| 5th | five letters up, same sharp/flat as the root; exceptions B → F♯ and B♭ → F; m7♭5 lowers it a half step |
+| 3rd | skip one letter, then know the accidental: C F G white (E A B) · D E A sharp (F♯ G♯ C♯) · D♭ E♭ A♭ natural (F G C) · B♭ → D · B → D♯ · G♭ → B♭; minor lowers it a half step |
+
+Chord tones always skip a letter (D‑F‑A‑C), so only the sharps and flats change. Drill it away from the horn: see a chord symbol, say R‑3‑5‑7 aloud within 2 seconds, then in random order (musictheory.net "Chord Construction").
+
+**2. Learning a tune's changes** (combined from the books below)
+1. Listen and follow the form until you can keep your place without the chart.
+2. Sing, then play, the roots with the track; then sing them without it.
+3. Add one chord tone at a time: the whole tune on 5ths only, then 3rds only, then 7ths only. Say each note before playing it.
+4. Full arpeggios 1‑3‑5‑7, then other orders (5‑3‑7‑1) so it isn't just finger memory.
+5. 3rds and 7ths (guide tones), each to the nearest note of the next chord; the 7th usually drops a half step to the next 3rd.
+6. Simple lines from those notes: whole → half → quarter notes → free rhythm.
+7. Only then scales, licks, chromatic notes.
+
+**Habits:** slow with a backing track (iReal Pro set to B♭), speed up only after a few clean runs · loop the 2–4 bars that trip you up · sing it before you play it, hear the next note first · fewer notes, good rhythm (try a one-note solo). **The test:** play from a chord-symbols-only chart, in time, without stopping.
+
+**Where each source helps** (verdicts in [books](../library/books.md) and [courses](../library/courses.md)):
+- **The real how-to:**
+  - O'Neill *Jazz Method* Ch.24 (book pp.78–79): sing then play the roots; one chord tone per beat; lines in whole → half → quarter notes; all by memory and ear.
+  - Birch *Rhythm Changes Soloing* Ch.1–2 (pp.11–24): form first; roots until you know them from memory, sung with and without the track; then 5, 3, 7 one at a time.
+  - *Standards Workbook* steps 2, 3, 6: arpeggiate from memory, in other orders, then root + guide tones.
+  - Watkins *Fundamentals of Jazz Improvisation* ch.06 §7A and ch.09 (blues): sustain roots, then 3rds, 5ths, 7ths over a loop, and sing them.
+- **Exercises on one tune:** Jacobsen *Let's Play Jazz!* (root/5th in Ch.3, the learning order in Ch.8 p.54; it never says *how* to memorize, so use the steps above).
+- **Ear side:** Playbook LIST method (sing the roots, pp.16–17) and Lesson 1 guide tones · Aebersold *Jazz Ear Training* (hear the bass first).
+- **With backing tracks:** BetterSax *Chord Tone Zone*; Shed *Play Sax by Ear Cheatsheet* for the habits.
+- **Articulation and band skills:** Watkins ch.03 ("tongue the upbeat, slur to the downbeat" is the base, not every note), ch.13 forms, ch.16 intros/tags, ch.17 band hand signals.
