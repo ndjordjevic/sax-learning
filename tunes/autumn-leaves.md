@@ -2,15 +2,19 @@
 
 **Done (2026-11-18):** ✅ listening · melody in the head · melody and guide tones from the sheet · following the changes by ear over Playbook backing track 1.
 
-**Next (2026-11-21):**
-1. Warm up on the chord tones over a drone (concert G drone = tenor A for the minor half).
-2. Over a backing track, very slowly, add one layer at a time, following the chart:
-   1. roots;
-   2. root + 5th (*Let's Play Jazz!* Ch.3 p.12);
-   3. guide tones (Playbook);
-   4. arpeggios.
-3. Stick to the Playbook and *Let's Play Jazz!* for now.
-4. This is also the first tune for step 5 of the daily plan (start improvising).
+**Chord-tone plan (2026-11-29)**, using *Let's Play Jazz!* (Jacobsen) *Falling Leaves*, the same changes in the band key. One step at a time; move on when the "done" line is true.
+
+The chords (Jacobsen tenor p.12): A A B C, 32 bars. **7 core chords:** Dm7 G7 Cmaj7 Fmaj7 · Bø7 E7 Am7. **4 extras**, half a bar to a bar each: A7 (end of the first A and of the tune), and D7 · Gm7 C7 in the C section (Am7 **D7** | **Gm7 C7**). Play E7♭9 and E7♯9 as plain E7 for now. Notes of every chord: the table below.
+
+1. **The 7 chords as arpeggios, no track.** Up and down 1‑3‑5‑7‑5‑3‑1, slowly, saying the chord name ("D minor 7"), not the notes. First Dm7 G7 Cmaj7 Fmaj7, then Bø7 E7 Am7. *Done:* you can play each one on hearing its name, without looking.
+2. **Root + 5th over the track** (Jacobsen Ch.3 p.12, Play-Along 2), what you're doing now. For the extras, the root alone is fine. *Done:* a full chorus reading only the chord symbols, not the notes.
+3. **One note per chord** (Pollack): a whole chorus on 3rds only, then 7ths only, then 5ths, half or whole notes. *Done:* each one, a full chorus, from the chord symbols.
+4. **Arpeggios over the track** (Jacobsen p.14–15 up; p.16 up and down alternating). Then the nearest-note version: Online Sax Academy *7th Chord Exercises* tenor p.4 (Dm7 G7 Cmaj7 and Bø7 E7 Am, from all four starting notes). *Done:* p.14–15 from the chord symbols, and p.4 from memory.
+5. **Make it music:** one chord tone per bar with your own rhythm and articulation (Pollack, Online Sax Academy), then a solo using only chord tones over Play-Along 3. The Online Sax Academy *Autumn Leaves* Study (tenor pp.9–11) gives you 4 bars to copy, then 4 of your own.
+
+**How:** start slower than feels necessary. If the Jacobsen track is too fast, use iReal Pro (*Autumn Leaves*, B♭ instrument) at 80–100 bpm. Keep a steady rhythm before adding notes; if you lose time, play fewer notes. Loop the 2 bars that trip you up.
+
+**Later, not now:** the 4 extras as arpeggios · Jacobsen scales (p.16) · Jamie Anderson's 12-key sheets (#251, #326) · his up-and-down-the-horn drill · Birch pentatonic.
 
 **Material**
 - **Playbook** study #1. The key is concert G minor = tenor A minor, the same as the band.
