@@ -127,6 +127,16 @@ After 5–6 choruses this way you start hearing the changes coming, which also k
 
 The PDF is *Autumn Leaves* in tenor A minor (the band key); see [the tune file](../tunes/autumn-leaves.md).
 
+**More chord-tone drills** (not yet placed in a plan):
+- **Jamie Anderson #326** (video *How To Learn Chord Tones (and KEEP Them Learned!)*, youtube.com/watch?v=20N4oeSHonY; PDF on pCloud `3 Theory/How To Learn Chord Tones (#326) - Jamie Anderson (Get Your Sax Together).pdf`):
+  1. Diatonic 7ths **from the IV** (IVmaj7 V7 vi m7 viiø7), so one of each type per key, 12 keys.
+  2. iii–VI–ii–V–I in 12 keys, then up one chord and down the next from its 3rd (the ii's ♭7 → the V's 3rd).
+  3. Arpeggiate a standard's chords, then change the key in iReal Pro.
+  4. Bonus (video only): quarter-note chord tones up and down the whole horn, keeping the direction at each chord change and turning at the top/bottom; each chorus starts on a different note.
+
+  The PDF's last page is a chart of all 48 chords (4 types × 12 roots).
+- **Online Sax Academy, *6 Exercises to Master Your Chord Tones*** (youtube.com/watch?v=u8kKVLop5vI; PDF on pCloud `3 Theory/7th Chord Exercises (6 Exercises to Master Your Chord Tones) - Online Sax Academy - Alto, Tenor & Concert.pdf`, tenor pp.3–4): Cmaj7, C7, Cm7, Cø7 in all four inversions; then Dm7 G7 Cmaj7 and Bø7 E7 Am6 (both halves of *Autumn Leaves* on tenor), 4 times each, moving to the nearest inversion at each change. Note names printed.
+
 **Habits:** slow with a backing track (iReal Pro set to B♭), speed up only after a few clean runs · loop the 2–4 bars that trip you up · sing it before you play it, hear the next note first · fewer notes, good rhythm (try a one-note solo). **The test:** play from a chord-symbols-only chart, in time, without stopping.
 
 **Where each source helps** (verdicts in [books](../library/books.md) and [courses](../library/courses.md)):
