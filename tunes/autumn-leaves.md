@@ -28,6 +28,31 @@
 - **Tenor chords:** Dm7 G7 Cmaj7 Fmaj7 · Bm7♭5 E7 Am6.
 - **iReal Pro** shows Am6 where the 557 has Am7; edit the chart in the app if you want it to match.
 
+**Chord tones (tenor key)**
+
+The 557 has 7 main chords; the minor home chord is written "Am" (play Am7 or Am6). Two keys share the same notes: **ii–V–I in C major** (Dm7 G7 Cmaj7, then Fmaj7) and **minor ii–V–i in A minor** (Bm7♭5 E7 Am).
+
+| Chord | R‑3‑5‑7 | Comes from |
+|---|---|---|
+| Dm7 | D‑F‑A‑C | C major = A natural minor (same notes) |
+| G7 | G‑B‑D‑F | 〃 |
+| Cmaj7 | C‑E‑G‑B | 〃 |
+| Fmaj7 | F‑A‑C‑E | 〃 |
+| Bm7♭5 | B‑D‑F‑A | 〃 |
+| Am7 / Am6 | A‑C‑E‑G / A‑C‑E‑**F♯** | 〃 (m6: the 7th becomes a 6th) |
+| E7 | E‑**G♯**‑B‑D | A harmonic minor (raised 3rd on the V) |
+
+**Optional, the Playbook version and the 557's chords in brackets** (borrowed from other keys, each leading into the next chord):
+
+| Chord | R‑3‑5‑7 | Where |
+|---|---|---|
+| A7 | A‑**C♯**‑E‑G | Playbook bar 9, leads back to Dm7; 557 (A7) at the very end |
+| D7 | D‑**F♯**‑A‑C | Playbook bar 23 (minor i–IV7); 557 (D9) in the last section |
+| Gm7 | G‑**B♭**‑D‑F | Playbook bar 24, ii–V into F; 557 (Gm13) |
+| C7 | C‑E‑G‑**B♭** | 〃; 557 (C13♭9) |
+
+On Jamie Anderson's sheet (see [how to learn a standard](../band/how-to-learn-a-standard.md)) the 7 main chords are in the C line (E7 in the A line); A7, D7, Gm7 and C7 are in the D, G and F lines. Learn the C line plus E7 first.
+
 **Extras only this tune has** (*Let's Play Jazz!*, for steps 5–7 of [how to learn a standard](../band/how-to-learn-a-standard.md)):
 - root + 5th, then arpeggios → scales → digit patterns over Play-Along 2 (Ch.3);
 - *Falling Leaves*: a new melody on the same changes (tenor chart p.9), copied from Listening Track 1;

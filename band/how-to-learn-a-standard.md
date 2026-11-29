@@ -93,6 +93,13 @@ Summary from 2026-11-28, after checking every owned book and course for real "ho
 
 Chord tones always skip a letter (D‑F‑A‑C), so only the sharps and flats change. Drill it away from the horn: see a chord symbol, say R‑3‑5‑7 aloud within 2 seconds, then in random order (musictheory.net "Chord Construction").
 
+**Learning all four chord types in every key: Jamie Anderson's 3 steps** (video *Learn Your CHORD TONES On Sax The EASY Way!*, youtu.be/crSlU1PMbPk; cheat sheet on pCloud `3 Theory/Learn Your Chord Tones (#251) - Jamie Anderson (Get Your Sax Together).pdf`). Every major scale already holds the four types: build a 7th chord on each scale note and you get I maj7 · ii m7 · iii m7 · IV maj7 · V 7 · vi m7 · vii ø7. The sheet writes them out for all 12 keys, going up a 5th each time (C G D A E B F♯ D♭ A♭ E♭ B♭ F).
+1. **One key, up and down each chord:** CΔ, Dm7, Em7, FΔ, G7, Am7, Bø7. **Look at or picture the chord symbol while you play**: think "D minor 7", not "notes of C major".
+2. **Up one, down the next:** up CΔ (C‑E‑G‑B), step up to C, down Dm7 (C‑A‑F‑D), up Em7, down FΔ, and so on. Then the next key; each new key repeats some known chords (Am7 is in C and G) and adds a few new ones.
+3. **On tunes:** a standard in iReal Pro (set to B♭), arpeggiate each chord as it comes, 4 quarter notes per chord. Use many tunes.
+
+Start with the C line: it's the *Falling Leaves* chords on tenor (Dm7 G7 Cmaj7 Fmaj7 Bm7♭5 Am7). Minor keys use the same chords as their relative major (A minor = the C line), except that the V is usually a dominant 7 (E7, found in the A line). Not on the sheet: m6, 7♭9, dim7. Later, start the arpeggios on the 3rd or 5th too.
+
 **2. Learning a tune's changes** (combined from the books below)
 1. Listen and follow the form until you can keep your place without the chart.
 2. Sing, then play, the roots with the track; then sing them without it.
