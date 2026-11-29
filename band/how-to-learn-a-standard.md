@@ -109,6 +109,15 @@ Start with the C line: it's the *Falling Leaves* chords on tenor (Dm7 G7 Cmaj7 F
 6. Simple lines from those notes: whole → half → quarter notes → free rhythm.
 7. Only then scales, licks, chromatic notes.
 
+**Dave Pollack's version of steps 3–6** (video *The BEST Way to Learn Chord Changes!*, youtube.com/watch?v=VKvkQ0vOmDg; B♭ worksheet for *Blue Bossa* on pCloud `3 Theory/Outlining Chord Changes (Blue Bossa worksheet) - Dave Pollack - Bb Instruments.pdf`):
+1. **Work out the notes before you play:** write each chord's tones as numbers from its root's major scale (minor 1 ♭3 5, m7♭5 1 ♭3 ♭5 ♭7, 7♭9 1 3 5 ♭7 ♭9), so you never practise wrong notes.
+2. **One note per chord, whole notes, a full chorus each:** roots (the road map), then 3rds (the best landing note), then 5ths (watch the ♭5), then 7ths (plus the ♭9 for 2 beats on 7♭9 chords).
+3. **One chord tone, played musically:** a chorus on 3rds only, but change rhythm, articulation and dynamics to fit the style. It already sounds like a solo. Repeat on other chord tones.
+4. **Chord tones only:** solo with any chord tone of each chord, no scale or chromatic notes, still in style.
+5. **Free solo,** listening for which chord tones you land on.
+
+After 5–6 choruses this way you start hearing the changes coming, which also keeps your place in the form. The worksheet is *Blue Bossa* (557 p.40) in tenor D minor: page 1 every chord spelled out, pages 2–3 a whole-note chorus each for roots, 3rds, 5ths, 7ths + 9ths. It simplifies Dm and Gm to triads, so its 7th chorus plays the 5th there.
+
 **Habits:** slow with a backing track (iReal Pro set to B♭), speed up only after a few clean runs · loop the 2–4 bars that trip you up · sing it before you play it, hear the next note first · fewer notes, good rhythm (try a one-note solo). **The test:** play from a chord-symbols-only chart, in time, without stopping.
 
 **Where each source helps** (verdicts in [books](../library/books.md) and [courses](../library/courses.md)):
@@ -116,6 +125,7 @@ Start with the C line: it's the *Falling Leaves* chords on tenor (Dm7 G7 Cmaj7 F
   - O'Neill *Jazz Method* Ch.24 (book pp.78–79): sing then play the roots; one chord tone per beat; lines in whole → half → quarter notes; all by memory and ear.
   - Birch *Rhythm Changes Soloing* Ch.1–2 (pp.11–24): form first; roots until you know them from memory, sung with and without the track; then 5, 3, 7 one at a time.
   - *Standards Workbook* steps 2, 3, 6: arpeggiate from memory, in other orders, then root + guide tones.
+  - Dave Pollack *Outlining Chord Changes* (above): one note per chord, then one note in style, then chord tones only.
   - Watkins *Fundamentals of Jazz Improvisation* ch.06 §7A and ch.09 (blues): sustain roots, then 3rds, 5ths, 7ths over a loop, and sing them.
 - **Exercises on one tune:** Jacobsen *Let's Play Jazz!* (root/5th in Ch.3, the learning order in Ch.8 p.54; it never says *how* to memorize, so use the steps above).
 - **Ear side:** Playbook LIST method (sing the roots, pp.16–17) and Lesson 1 guide tones · Aebersold *Jazz Ear Training* (hear the bass first).
