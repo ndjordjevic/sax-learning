@@ -5,7 +5,7 @@ Built 2026-11-24 from the MP3 track names in pCloud `2 Jazz Methods & Etudes/Hal
 Three volume numbers appear twice (14, 32 and 45): both folders are listed. Vol. 128 (*Vocal Standards*) is not in the collection.
 
 ## Your band tunes found in the collection
-Exact title matches only, so a tune can hide under another spelling. No exact match for: *Blue Bossa*, *Blue Moon*, *Blue Monk*, *In a Mellow Tone*, *Jeepers Creepers*, *Just Friends*, *Secret Love*, *Tea for Two*, *Wave*. Check the key on the B♭ page before using a version.
+Exact title matches only, so a tune can hide under another spelling. No exact match for: *Blue Bossa*, *Blue Moon*, *Blue Monk*, *Jeepers Creepers*, *Just Friends*, *Secret Love*, *Tea for Two*, *Wave*. Check the key on the B♭ page before using a version. *In a Mellow Tone* is only in the Vol. 1 US-edition PDF (sheet only, no audio; see Vol. 1 below).
 
 | Band tune | Volumes |
 |---|---|
@@ -28,6 +28,7 @@ Exact title matches only, so a tune can hide under another spelling. No exact ma
 | I Got Rhythm | 53 |
 | I'll Remember April | 34 |
 | Indiana | 24 |
+| In a Mellow Tone | 1 (US-edition PDF only, no audio) |
 | It Could Happen to You | 27 |
 | Love Is Here to Stay | 45 |
 | Mack the Knife | 100 |
@@ -60,7 +61,7 @@ Exact title matches only, so a tune can hide under another spelling. No exact ma
 
 ## Volumes and songs
 
-**1 Duke Ellington**: Caravan · Do Nothinin' Till You Hear From Me · I'm Beginning To See The Light · I'm Just A Lucky So And So · In A Sentimental Mood · Perdido · Prelude To A Kiss · Satin Doll · Sophisticated Lady · Take The A Train
+**1 Duke Ellington**: Caravan · Do Nothinin' Till You Hear From Me · I'm Beginning To See The Light · I'm Just A Lucky So And So · In A Sentimental Mood · Perdido · Prelude To A Kiss · Satin Doll · Sophisticated Lady · Take The A Train. Also in the folder: `HLJazzPA 1 Duke Ellington (US edition, no audio).pdf`, the US edition (68 pp, image-only, no MP3s), which swaps the 3 tunes above for Don't Get Around Much Anymore · **In a Mellow Tone** · It Don't Mean a Thing.
 
 **2 Miles Davis**: All Blues · Blue in Green · Four · Half Nelson · Milestones · Nardis · Seven Steps to Heaven · So What · Solar · Tune Up
 
