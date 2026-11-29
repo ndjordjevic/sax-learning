@@ -53,6 +53,12 @@ The 557 has 7 main chords; the minor home chord is written "Am" (play Am7 or Am6
 
 On Jamie Anderson's sheet (see [how to learn a standard](../band/how-to-learn-a-standard.md)) the 7 main chords are in the C line (E7 in the A line); A7, D7, Gm7 and C7 are in the D, G and F lines. Learn the C line plus E7 first.
 
+**Online Sax Academy worksheet** (pCloud `3 Theory/How to Play Chord Changes (#155, Autumn Leaves) - Online Sax Academy - Alto & Tenor.pdf`, tenor pages; method in [how to learn a standard](../band/how-to-learn-a-standard.md)). It's in the band's tenor A minor:
+- p.2: every chord as R‑3‑5‑7;
+- p.9: roots, then root + 3rd in a fixed rhythm, then voice leading with 1‑3‑5‑7 (bars 1–8);
+- pp.9–11: the *Autumn Leaves* Study, with 4 written bars then 4 slash bars to improvise, alternating, over the whole tune (call and response);
+- pp.12–14: the same with note names printed.
+
 **Extras only this tune has** (*Let's Play Jazz!*, for steps 5–7 of [how to learn a standard](../band/how-to-learn-a-standard.md)):
 - root + 5th, then arpeggios → scales → digit patterns over Play-Along 2 (Ch.3);
 - *Falling Leaves*: a new melody on the same changes (tenor chart p.9), copied from Listening Track 1;

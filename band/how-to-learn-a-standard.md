@@ -118,6 +118,15 @@ Start with the C line: it's the *Falling Leaves* chords on tenor (Dm7 G7 Cmaj7 F
 
 After 5–6 choruses this way you start hearing the changes coming, which also keeps your place in the form. The worksheet is *Blue Bossa* (557 p.40) in tenor D minor: page 1 every chord spelled out, pages 2–3 a whole-note chorus each for roots, 3rds, 5ths, 7ths + 9ths. It simplifies Dm and Gm to triads, so its 7th chorus plays the 5th there.
 
+**Online Sax Academy's rhythm-first version** (video *Learn to Play Chord Changes – Beginner to Advanced*, youtube.com/watch?v=GRMTTNoHqTo; PDF on pCloud `3 Theory/How to Play Chord Changes (#155, Autumn Leaves) - Online Sax Academy - Alto & Tenor.pdf`, tenor pages 2 and 9–14):
+1. **Fix a simple 2-bar rhythm and repeat it** through the tune on roots only. Then keep the roots and vary the rhythm.
+2. **Add the 3rd** (two notes per chord, rhythm still first), then the 5th, then the 7th. Don't memorize all the chord tones at once.
+3. **With all four, voice-lead:** at the end of each bar, move to the *nearest* chord tone of the next chord instead of jumping to the root.
+4. **Overload rule:** if you lose time or give up the rhythm to fit notes in, cut back: fewer notes, slower, simpler rhythm.
+5. **Call and response:** a 2-bar rhythm played twice over 4 bars, then copy it yourself over the next 4, at your level (roots only → voice leading).
+
+The PDF is *Autumn Leaves* in tenor A minor (the band key); see [the tune file](../tunes/autumn-leaves.md).
+
 **Habits:** slow with a backing track (iReal Pro set to B♭), speed up only after a few clean runs · loop the 2–4 bars that trip you up · sing it before you play it, hear the next note first · fewer notes, good rhythm (try a one-note solo). **The test:** play from a chord-symbols-only chart, in time, without stopping.
 
 **Where each source helps** (verdicts in [books](../library/books.md) and [courses](../library/courses.md)):
@@ -126,6 +135,7 @@ After 5–6 choruses this way you start hearing the changes coming, which also k
   - Birch *Rhythm Changes Soloing* Ch.1–2 (pp.11–24): form first; roots until you know them from memory, sung with and without the track; then 5, 3, 7 one at a time.
   - *Standards Workbook* steps 2, 3, 6: arpeggiate from memory, in other orders, then root + guide tones.
   - Dave Pollack *Outlining Chord Changes* (above): one note per chord, then one note in style, then chord tones only.
+  - Online Sax Academy *How to Play Chord Changes* (above): a fixed rhythm first, add chord tones one by one, voice-lead to the nearest one.
   - Watkins *Fundamentals of Jazz Improvisation* ch.06 §7A and ch.09 (blues): sustain roots, then 3rds, 5ths, 7ths over a loop, and sing them.
 - **Exercises on one tune:** Jacobsen *Let's Play Jazz!* (root/5th in Ch.3, the learning order in Ch.8 p.54; it never says *how* to memorize, so use the steps above).
 - **Ear side:** Playbook LIST method (sing the roots, pp.16–17) and Lesson 1 guide tones · Aebersold *Jazz Ear Training* (hear the bass first).
