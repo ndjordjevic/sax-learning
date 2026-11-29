@@ -118,6 +118,11 @@ Start with the C line: it's the *Falling Leaves* chords on tenor (Dm7 G7 Cmaj7 F
 
 After 5–6 choruses this way you start hearing the changes coming, which also keeps your place in the form. The worksheet is *Blue Bossa* (557 p.40) in tenor D minor: page 1 every chord spelled out, pages 2–3 a whole-note chorus each for roots, 3rds, 5ths, 7ths + 9ths. It simplifies Dm and Gm to triads, so its 7th chorus plays the 5th there.
 
+*Follow-up video* (*Memorize Any Chord Changes With THIS Method!*, youtube.com/watch?v=z-uxhZHEcS4; B♭ worksheet for *Recorda Me*, not a band tune, on pCloud `3 Theory/Memorize Any Chord Changes (Recorda Me worksheet) - Dave Pollack - Bb Instruments.pdf`). It does the same one-note-per-chord step (roots → 3rds → 5ths → 7ths, many choruses each, roots alone for a week if needed), then adds:
+- **All four chord tones in time with a track:** root position 1‑3‑5‑7 (quarter notes, eighth notes on 2-beat chords; move the octave to avoid big jumps);
+- then a full chorus of each inversion: 3‑5‑7‑1, 5‑7‑1‑3, 7‑1‑3‑5;
+- keep the inversions whose sound you like as material for solo lines.
+
 **Online Sax Academy's rhythm-first version** (video *Learn to Play Chord Changes – Beginner to Advanced*, youtube.com/watch?v=GRMTTNoHqTo; PDF on pCloud `3 Theory/How to Play Chord Changes (#155, Autumn Leaves) - Online Sax Academy - Alto & Tenor.pdf`, tenor pages 2 and 9–14):
 1. **Fix a simple 2-bar rhythm and repeat it** through the tune on roots only. Then keep the roots and vary the rhythm.
 2. **Add the 3rd** (two notes per chord, rhythm still first), then the 5th, then the 7th. Don't memorize all the chord tones at once.
