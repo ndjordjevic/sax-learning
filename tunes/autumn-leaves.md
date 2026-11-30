@@ -12,9 +12,11 @@ The chords (Jacobsen tenor p.12): A A B C, 32 bars. **7 core chords:** Dm7 G7 Cm
 4. **Arpeggios over the track** (Jacobsen p.14–15 up; p.16 up and down alternating). Then the nearest-note version: Online Sax Academy *7th Chord Exercises* tenor p.4 (Dm7 G7 Cmaj7 and Bø7 E7 Am, from all four starting notes). *Done:* p.14–15 from the chord symbols, and p.4 from memory.
 5. **Make it music:** one chord tone per bar with your own rhythm and articulation (Pollack, Online Sax Academy), then a solo using only chord tones over Play-Along 3. The Online Sax Academy *Autumn Leaves* Study (tenor pp.9–11) gives you 4 bars to copy, then 4 of your own.
 
+**Optional alongside:** end a session with a chorus of **embellished melody** (Dave Pollack Level 1, below): the written melody, then change rhythms, repeat or displace notes, always keeping the tune in mind.
+
 **How:** start slower than feels necessary. If the Jacobsen track is too fast, use iReal Pro (*Autumn Leaves*, B♭ instrument) at 80–100 bpm. Keep a steady rhythm before adding notes; if you lose time, play fewer notes. Loop the 2 bars that trip you up.
 
-**Later, not now:** the 4 extras as arpeggios · Jacobsen scales (p.16) · Jamie Anderson's 12-key sheets (#251, #326) · his up-and-down-the-horn drill · Birch pentatonic.
+**Later, not now:** the 4 extras as arpeggios · Jacobsen scales (p.16) · Jamie Anderson's 12-key sheets (#251, #326) · his up-and-down-the-horn drill · Birch pentatonic · Dave Pollack Level 2 key centers · half-step approach into the 3rd (Level 3).
 
 **Material**
 - **Playbook** study #1. The key is concert G minor = tenor A minor, the same as the band.
@@ -62,6 +64,11 @@ On Jamie Anderson's sheet (see [how to learn a standard](../band/how-to-learn-a-
 - p.9: roots, then root + 3rd in a fixed rhythm, then voice leading with 1‑3‑5‑7 (bars 1–8);
 - pp.9–11: the *Autumn Leaves* Study, with 4 written bars then 4 slash bars to improvise, alternating, over the whole tune (call and response);
 - pp.12–14: the same with note names printed.
+
+**Dave Pollack, *3 Levels of Playing Autumn Leaves*** (video *Learn Any Song With THIS Method! "Autumn Leaves"*, youtube.com/watch?v=OOuxLpVN3wo; worksheet in `Band Tunes/Autumn Leaves/Autumn Leaves - 3 Levels worksheet - Dave Pollack - C, Eb, Bb & Bass Clef.pdf`, B♭ pages 5–6, band's tenor A minor, A section written once with 1st/2nd endings; he plays tenor at 160 bpm):
+1. **Embellish the melody** (p.5): play it straight, then vary rhythm, repeat/displace notes, add a few; keep the melody in mind.
+2. **Key centers** (p.6): one scale over several bars. Tenor **C major** over Dm7 G7 Cmaj7 Fmaj7 (bars 1–4 of each A, second half of B); **A harmonic minor** over Bm7♭5 E7 Am (bars 5–8 of each A, first half of B, C's first 2 and last 4 bars); **F major** over Am7 D7 | Gm7 C7 in C. Move through the scale making melodies, don't hold one note.
+3. **Chord tones and voice leading** (p.6, every chord stacked 1‑3‑5‑7, E7 with ♭9): one note per chord (roots → 3rds → 5ths → 7ths), then all 4 per bar and inversions, or land on each chord's 3rd approached from a half step below.
 
 **Extras only this tune has** (*Let's Play Jazz!*, for steps 5–7 of [how to learn a standard](../band/how-to-learn-a-standard.md)):
 - root + 5th, then arpeggios → scales → digit patterns over Play-Along 2 (Ch.3);
