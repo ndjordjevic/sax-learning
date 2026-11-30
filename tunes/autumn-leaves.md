@@ -48,6 +48,8 @@ The 557 has 7 main chords; the minor home chord is written "Am" (play Am7 or Am6
 | Am7 / Am6 | A‑C‑E‑G / A‑C‑E‑**F♯** | 〃 (m6: the 7th becomes a 6th) |
 | E7 | E‑**G♯**‑B‑D | A harmonic minor (raised 3rd on the V) |
 
+**Memory trick** (Lynden Blades, *Master Saxophone Chord Tones Instantly*, youtube.com/watch?v=u_tqTM-ybQY): staff lines + spaces give the chain **E G B D F A C** E G B D… Start on the chord's root and read 4 letters (5 for the 9th); only the ♯/♭ change. Here every core chord is a plain slice of the chain (D F A C, G B D F, C E G B, F A C E, B D F A, A C E G), except E7: E **G♯** B D.
+
 **Optional, the Playbook version and the 557's chords in brackets** (borrowed from other keys, each leading into the next chord):
 
 | Chord | R‑3‑5‑7 | Where |
