@@ -11,6 +11,14 @@ Levels here come from publisher and retailer pages, not deep-reads.
   - solo transcriptions.
 
   On sale ≈ RSD 5,360 (regular ≈ 13,940), no refunds. Same publisher as the *Standards Workbook*.
+- **Martin Cohen, *The Complete Jazz Theory Course – Jazz Chords/Scales & More*** (Udemy, [link](https://www.udemy.com/course/complete-jazz-theory-course-jazz-chords-scales/); checked 2026-12-01). For later, once Autumn Leaves chord tones feel solid; **buy only on a Udemy sale** (often ≈ €10–15).
+  - 4h 49m, 55 lectures; rated 4.6 (667 ratings); updated 1/2024.
+  - Not tied to one instrument (sax included); comes with sound samples and a PDF summary per section.
+  - Assumes intervals, major/natural minor, and m7/7/maj7 chords.
+  - Useful soon: intro (15 min), adding notes to chords (9/11/13, 26 min), major-scale harmony (modes, ii–V–I, 1h 09m).
+  - Much later: melodic minor/altered, diminished, whole tone, other scales, slash chords, reharmonization.
+  - Overlaps Terefenko Ch.6–7 (owned).
+  - Skipped instead: Julian Bradley's *Jazz Theory Explained* ebook (jazztutorial.com, $29). It's piano-centred, and most of it is on his free YouTube channel.
 - **Radley, *The "Real Easy" Ear Training Book*** (Sher). The next ear-training book, if wanted.
 - **The Jazz Standards Playbook Vols. 2–4** (10 tunes each, $29 per volume).
 - **The Jazz Method for Tenor Saxophone, revised edition** (O'Neill, Schott ED 12420D, about 2021, ~136 pp). Mainly to get the **online audio** that the owned 1992 edition is missing.
