@@ -26,7 +26,7 @@ Phases 1–5 in detail: [plan/study-plan.md](plan/study-plan.md). They're frozen
    - Work on guide tones, chord tones and scale tones, using the techniques in the Playbook, Let's Play Jazz! and Birch *Rhythm Changes Soloing* (Ch.1–4, chord-tone soloing, first), plus chord tones over a drone.
    - **Analyze each tune:** its form (AABA, ABAC, blues…) and its progressions (ii–V–Is, turnarounds).
 
-**Off the sax:** ear training (Aebersold *Jazz Ear Training*) · jazz theory (BetterSax Harmonic Foundation videos 01–05) · listening.
+**Off the sax:** alternate days, one day ear training (Aebersold *Jazz Ear Training*), the next day jazz theory (BetterSax Harmonic Foundation videos 01–05; for the theory behind the current tunes, dip into Terefenko Ch.1–2 and 6 with Claude) · listening any day.
 
 **Weekly:** the band, reading from the 557. Until the Bb edition arrives, read tenor a whole step up.
 
