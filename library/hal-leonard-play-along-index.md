@@ -30,8 +30,10 @@ Exact title matches only, so a tune can hide under another spelling. No exact ma
 | Indiana | 24 |
 | In a Mellow Tone | 1 (US-edition PDF only, no audio) |
 | It Could Happen to You | 27 |
+| It Don't Mean a Thing | 1 (US-edition PDF only, no audio) |
 | Love Is Here to Stay | 45 |
 | Mack the Knife | 100 |
+| Misty | 4 |
 | Moonglow | 106 |
 | Moonlight in Vermont | 54 |
 | My Little Suede Shoes | 26 |
