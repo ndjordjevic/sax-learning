@@ -33,7 +33,7 @@ gotchas that each cost a failed attempt. `tools/remove_sax.py` is the reusable s
 (needs the `.venv-demucs` virtualenv). `tools/key_compare.py` estimates each track's concert key
 and the semitone shift between tracks (e.g. alto vs tenor play-alongs); it uses an STFT chroma
 because CQT chroma gave false "same pitch" results.
-`tools/squeeze_pdf.py` tightens a 1-page lead-sheet PDF vertically (keeps it vector) for page-width reading; the compact sheets in `Band Tunes/` are named `…, compact).pdf`.
+`tools/squeeze_pdf.py` tightens a lead-sheet PDF vertically onto one tall page (keeps it vector; multi-page OK, 5th arg drops browser print headers/footers) for page-width reading; the compact sheets in `Band Tunes/` are named `…, compact).pdf`.
 
 Linux machine tooling (installed 2026-11-13): `ffmpeg`/`ffprobe`, `sox`, `pdftotext`/`pdftoppm`,
 `tesseract`; `.venv-demucs/` holds CPU-only torch + demucs, numpy, scipy, librosa, soundfile
