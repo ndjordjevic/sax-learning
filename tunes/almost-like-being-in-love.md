@@ -1,6 +1,6 @@
-# Almost Like Being in Love (Loewe & Lerner; 557 p.9): ⏭ after *All of Me*
+# Almost Like Being in Love (Loewe & Lerner; 557 p.9): 🔄 learning (started 2026-12-07)
 
-Material collected 2026-12-01. Not started yet. The bandmate's list marks it *new* (added 2026-11-25), no tempo.
+Material collected 2026-12-01. The bandmate's list marks it *new* (added 2026-11-25), no tempo.
 
 **Key:** concert B♭ major = **tenor C major** (no sharps or flats). **Form:** A A B A2, 8 + 8 + 8 + 12 bars, with a 2-bar pickup. The last A is stretched to 12 bars by a "swear I was falling" sequence over D♯°7.
 

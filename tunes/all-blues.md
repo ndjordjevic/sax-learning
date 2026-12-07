@@ -1,4 +1,4 @@
-# All Blues (Miles Davis; 557 p.7): ⏭ next tune after *Autumn Leaves*
+# All Blues (Miles Davis; 557 p.7): ✅ melody learned (2026-12-07)
 
 Everything owned, collected 2026-11-22.
 

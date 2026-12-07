@@ -20,7 +20,11 @@ Levels here come from publisher and retailer pages, not deep-reads.
   - Overlaps Terefenko Ch.6–7 (owned).
   - Skipped instead: Julian Bradley's *Jazz Theory Explained* ebook (jazztutorial.com, $29). It's piano-centred, and most of it is on his free YouTube channel.
 - **Radley, *The "Real Easy" Ear Training Book*** (Sher). The next ear-training book, if wanted.
-- **The Jazz Standards Playbook Vols. 2–4** (10 tunes each, $29 per volume).
+- **The Jazz Standards Playbook Vols. 2–4** (10 tunes each, $29 per volume). Tunes (from the members sales page, checked 2026-12-07; **band tunes in bold**):
+  - **Vol. 2:** **There Will Never Be Another You** · **Someday My Prince Will Come** · Tune Up · **Just Friends** · **Take the A Train** · Days of Wine and Roses · Alone Together · Solar · What Is This Thing Called Love? · **The Girl from Ipanema**
+  - **Vol. 3:** **Doxy** · There Is No Greater Love · **Bye Bye Blackbird** · Oleo · Song for My Father · Beautiful Love · **Georgia on My Mind** · **All Blues** · Yardbird Suite · If I Were a Bell
+  - **Vol. 4:** Sugar · My Shining Hour · **Misty** · East of the Sun · **Softly, as in a Morning Sunrise** · Well You Needn't · **How High the Moon** · Cherokee · Recorda Me · **On the Sunny Side of the Street**
+  - None has *Almost Like Being in Love*.
 - **The Jazz Method for Tenor Saxophone, revised edition** (O'Neill, Schott ED 12420D, about 2021, ~136 pp). Mainly to get the **online audio** that the owned 1992 edition is missing.
 
 ## Hal Leonard play-alongs (Bb charts; Playback+ slow-down and loop)

@@ -1,4 +1,4 @@
-# Autumn Leaves (557 p.21): 🔄 learning
+# Autumn Leaves (557 p.21): ✅ melody learned · 🔄 chord tones (improvisation)
 
 **Done (2026-11-18):** ✅ listening · melody in the head · melody and guide tones from the sheet · following the changes by ear over Playbook backing track 1.
 
