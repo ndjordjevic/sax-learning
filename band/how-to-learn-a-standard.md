@@ -93,7 +93,7 @@ Summary from 2026-11-28, after checking every owned book and course for real "ho
 
 Chord tones always skip a letter (D‑F‑A‑C), so only the sharps and flats change. Drill it away from the horn: see a chord symbol, say R‑3‑5‑7 aloud within 2 seconds, then in random order (musictheory.net "Chord Construction").
 
-**Learning all four chord types in every key: Jamie Anderson's 3 steps** (video *Learn Your CHORD TONES On Sax The EASY Way!*, youtu.be/crSlU1PMbPk; cheat sheet on pCloud `3 Theory/Learn Your Chord Tones (#251) - Jamie Anderson (Get Your Sax Together).pdf`). Every major scale already holds the four types: build a 7th chord on each scale note and you get I maj7 · ii m7 · iii m7 · IV maj7 · V 7 · vi m7 · vii ø7. The sheet writes them out for all 12 keys, going up a 5th each time (C G D A E B F♯ D♭ A♭ E♭ B♭ F).
+**Learning all four chord types in every key: Jamie Anderson's 3 steps** (video *Learn Your CHORD TONES On Sax The EASY Way!*, youtu.be/crSlU1PMbPk; cheat sheet on pCloud `3 Theory/YouTube Worksheets/Jamie Anderson (Get Your Sax Together)/Learn Your Chord Tones (#251) - Jamie Anderson (Get Your Sax Together).pdf`). Every major scale already holds the four types: build a 7th chord on each scale note and you get I maj7 · ii m7 · iii m7 · IV maj7 · V 7 · vi m7 · vii ø7. The sheet writes them out for all 12 keys, going up a 5th each time (C G D A E B F♯ D♭ A♭ E♭ B♭ F).
 1. **One key, up and down each chord:** CΔ, Dm7, Em7, FΔ, G7, Am7, Bø7. **Look at or picture the chord symbol while you play**: think "D minor 7", not "notes of C major".
 2. **Up one, down the next:** up CΔ (C‑E‑G‑B), step up to C, down Dm7 (C‑A‑F‑D), up Em7, down FΔ, and so on. Then the next key; each new key repeats some known chords (Am7 is in C and G) and adds a few new ones.
 3. **On tunes:** a standard in iReal Pro (set to B♭), arpeggiate each chord as it comes, 4 quarter notes per chord. Use many tunes.
@@ -109,7 +109,7 @@ Start with the C line: it's the *Falling Leaves* chords on tenor (Dm7 G7 Cmaj7 F
 6. Simple lines from those notes: whole → half → quarter notes → free rhythm.
 7. Only then scales, licks, chromatic notes.
 
-**Dave Pollack's version of steps 3–6** (video *The BEST Way to Learn Chord Changes!*, youtube.com/watch?v=VKvkQ0vOmDg; B♭ worksheet for *Blue Bossa* on pCloud `3 Theory/Outlining Chord Changes (Blue Bossa worksheet) - Dave Pollack - Bb Instruments.pdf`):
+**Dave Pollack's version of steps 3–6** (video *The BEST Way to Learn Chord Changes!*, youtube.com/watch?v=VKvkQ0vOmDg; B♭ worksheet for *Blue Bossa* on pCloud `3 Theory/YouTube Worksheets/Dave Pollack/Outlining Chord Changes (Blue Bossa worksheet) - Dave Pollack - Bb Instruments.pdf`):
 1. **Work out the notes before you play:** write each chord's tones as numbers from its root's major scale (minor 1 ♭3 5, m7♭5 1 ♭3 ♭5 ♭7, 7♭9 1 3 5 ♭7 ♭9), so you never practise wrong notes.
 2. **One note per chord, whole notes, a full chorus each:** roots (the road map), then 3rds (the best landing note), then 5ths (watch the ♭5), then 7ths (plus the ♭9 for 2 beats on 7♭9 chords).
 3. **One chord tone, played musically:** a chorus on 3rds only, but change rhythm, articulation and dynamics to fit the style. It already sounds like a solo. Repeat on other chord tones.
@@ -118,12 +118,12 @@ Start with the C line: it's the *Falling Leaves* chords on tenor (Dm7 G7 Cmaj7 F
 
 After 5–6 choruses this way you start hearing the changes coming, which also keeps your place in the form. The worksheet is *Blue Bossa* (557 p.40) in tenor D minor: page 1 every chord spelled out, pages 2–3 a whole-note chorus each for roots, 3rds, 5ths, 7ths + 9ths. It simplifies Dm and Gm to triads, so its 7th chorus plays the 5th there.
 
-*Follow-up video* (*Memorize Any Chord Changes With THIS Method!*, youtube.com/watch?v=z-uxhZHEcS4; B♭ worksheet for *Recorda Me*, not a band tune, on pCloud `3 Theory/Memorize Any Chord Changes (Recorda Me worksheet) - Dave Pollack - Bb Instruments.pdf`). It does the same one-note-per-chord step (roots → 3rds → 5ths → 7ths, many choruses each, roots alone for a week if needed), then adds:
+*Follow-up video* (*Memorize Any Chord Changes With THIS Method!*, youtube.com/watch?v=z-uxhZHEcS4; B♭ worksheet for *Recorda Me*, not a band tune, on pCloud `3 Theory/YouTube Worksheets/Dave Pollack/Memorize Any Chord Changes (Recorda Me worksheet) - Dave Pollack - Bb Instruments.pdf`). It does the same one-note-per-chord step (roots → 3rds → 5ths → 7ths, many choruses each, roots alone for a week if needed), then adds:
 - **All four chord tones in time with a track:** root position 1‑3‑5‑7 (quarter notes, eighth notes on 2-beat chords; move the octave to avoid big jumps);
 - then a full chorus of each inversion: 3‑5‑7‑1, 5‑7‑1‑3, 7‑1‑3‑5;
 - keep the inversions whose sound you like as material for solo lines.
 
-**Online Sax Academy's rhythm-first version** (video *Learn to Play Chord Changes – Beginner to Advanced*, youtube.com/watch?v=GRMTTNoHqTo; PDF on pCloud `3 Theory/How to Play Chord Changes (#155, Autumn Leaves) - Online Sax Academy - Alto & Tenor.pdf`, tenor pages 2 and 9–14):
+**Online Sax Academy's rhythm-first version** (video *Learn to Play Chord Changes – Beginner to Advanced*, youtube.com/watch?v=GRMTTNoHqTo; PDF on pCloud `3 Theory/YouTube Worksheets/Online Sax Academy/How to Play Chord Changes (#155, Autumn Leaves) - Online Sax Academy - Alto & Tenor.pdf`, tenor pages 2 and 9–14):
 1. **Fix a simple 2-bar rhythm and repeat it** through the tune on roots only. Then keep the roots and vary the rhythm.
 2. **Add the 3rd** (two notes per chord, rhythm still first), then the 5th, then the 7th. Don't memorize all the chord tones at once.
 3. **With all four, voice-lead:** at the end of each bar, move to the *nearest* chord tone of the next chord instead of jumping to the root.
@@ -133,14 +133,14 @@ After 5–6 choruses this way you start hearing the changes coming, which also k
 The PDF is *Autumn Leaves* in tenor A minor (the band key); see [the tune file](../tunes/autumn-leaves.md).
 
 **More chord-tone drills** (not yet placed in a plan):
-- **Jamie Anderson #326** (video *How To Learn Chord Tones (and KEEP Them Learned!)*, youtube.com/watch?v=20N4oeSHonY; PDF on pCloud `3 Theory/How To Learn Chord Tones (#326) - Jamie Anderson (Get Your Sax Together).pdf`):
+- **Jamie Anderson #326** (video *How To Learn Chord Tones (and KEEP Them Learned!)*, youtube.com/watch?v=20N4oeSHonY; PDF on pCloud `3 Theory/YouTube Worksheets/Jamie Anderson (Get Your Sax Together)/How To Learn Chord Tones (#326) - Jamie Anderson (Get Your Sax Together).pdf`):
   1. Diatonic 7ths **from the IV** (IVmaj7 V7 vi m7 viiø7), so one of each type per key, 12 keys.
   2. iii–VI–ii–V–I in 12 keys, then up one chord and down the next from its 3rd (the ii's ♭7 → the V's 3rd).
   3. Arpeggiate a standard's chords, then change the key in iReal Pro.
   4. Bonus (video only): quarter-note chord tones up and down the whole horn, keeping the direction at each chord change and turning at the top/bottom; each chorus starts on a different note.
 
   The PDF's last page is a chart of all 48 chords (4 types × 12 roots).
-- **Online Sax Academy, *6 Exercises to Master Your Chord Tones*** (youtube.com/watch?v=u8kKVLop5vI; PDF on pCloud `3 Theory/7th Chord Exercises (6 Exercises to Master Your Chord Tones) - Online Sax Academy - Alto, Tenor & Concert.pdf`, tenor pp.3–4): Cmaj7, C7, Cm7, Cø7 in all four inversions; then Dm7 G7 Cmaj7 and Bø7 E7 Am6 (both halves of *Autumn Leaves* on tenor), 4 times each, moving to the nearest inversion at each change. Note names printed.
+- **Online Sax Academy, *6 Exercises to Master Your Chord Tones*** (youtube.com/watch?v=u8kKVLop5vI; PDF on pCloud `3 Theory/YouTube Worksheets/Online Sax Academy/7th Chord Exercises (6 Exercises to Master Your Chord Tones) - Online Sax Academy - Alto, Tenor & Concert.pdf`, tenor pp.3–4): Cmaj7, C7, Cm7, Cø7 in all four inversions; then Dm7 G7 Cmaj7 and Bø7 E7 Am6 (both halves of *Autumn Leaves* on tenor), 4 times each, moving to the nearest inversion at each change. Note names printed.
 
 **Habits:** slow with a backing track (iReal Pro set to B♭), speed up only after a few clean runs · loop the 2–4 bars that trip you up · sing it before you play it, hear the next note first · fewer notes, good rhythm (try a one-note solo). **The test:** play from a chord-symbols-only chart, in time, without stopping.
 
