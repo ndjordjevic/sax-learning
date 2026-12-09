@@ -1,4 +1,4 @@
-# Almost Like Being in Love (Loewe & Lerner; 557 p.9): 🔄 learning (started 2026-12-07)
+# Almost Like Being in Love (Loewe & Lerner; 557 p.9): ✅ melody learned (2026-12-09)
 
 Material collected 2026-12-01. The bandmate's list marks it *new* (added 2026-11-25), no tempo.
 

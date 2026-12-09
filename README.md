@@ -22,7 +22,7 @@ Phases 1–5 in detail: [plan/study-plan.md](plan/study-plan.md). They're frozen
 1. **Long tones.**
 2. **Essential Elements:** in order (now Ex.23), stop at Ex.39. (Saxophon spielen Band 2 is on hold.)
 3. **Reading Jazz:** the next duet (now Duet 6), as written.
-4. **Band standard melody (main focus):** play the melody from the 557 over a backing track (iReal Pro, Quartet…). Do one band tune after another until every band tune's melody is learned. Listen to a couple of versions first. ✅ melody: *Autumn Leaves*, *All Blues*, *All of Me*. Now: [*Almost Like Being in Love*](tunes/almost-like-being-in-love.md) → next *All the Things You Are*.
+4. **Band standard melody (main focus):** play the melody from the 557 over a backing track (iReal Pro, Quartet…). Do one band tune after another until every band tune's melody is learned. Listen to a couple of versions first. ✅ melody: *Autumn Leaves*, *All Blues*, *All of Me*, *Almost Like Being in Love*. Now: [*All the Things You Are*](tunes/all-the-things-you-are.md) → next *Black Orpheus*.
 
 **Session 2: improvisation** (earlier in the day if possible, while fresh)
 1. **A few long tones.**

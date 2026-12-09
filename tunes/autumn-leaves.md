@@ -67,7 +67,7 @@ On Jamie Anderson's sheet (see [how to learn a standard](../band/how-to-learn-a-
 - pp.9–11: the *Autumn Leaves* Study, with 4 written bars then 4 slash bars to improvise, alternating, over the whole tune (call and response);
 - pp.12–14: the same with note names printed.
 
-**Dave Pollack, *3 Levels of Playing Autumn Leaves*** (video *Learn Any Song With THIS Method! "Autumn Leaves"*, youtube.com/watch?v=OOuxLpVN3wo; worksheet in `Band Tunes/Autumn Leaves/Autumn Leaves - 3 Levels worksheet - Dave Pollack - C, Eb, Bb & Bass Clef.pdf`, B♭ pages 5–6, band's tenor A minor, A section written once with 1st/2nd endings; he plays tenor at 160 bpm):
+**Dave Pollack, *3 Levels of Playing Autumn Leaves*** (video *Learn Any Song With THIS Method! "Autumn Leaves"*, youtube.com/watch?v=OOuxLpVN3wo; worksheet in `Band Tunes/Autumn Leaves/Charts & worksheets/Autumn Leaves - 3 Levels worksheet - Dave Pollack - C, Eb, Bb & Bass Clef.pdf`, B♭ pages 5–6, band's tenor A minor, A section written once with 1st/2nd endings; he plays tenor at 160 bpm):
 1. **Embellish the melody** (p.5): play it straight, then vary rhythm, repeat/displace notes, add a few; keep the melody in mind.
 2. **Key centers** (p.6): one scale over several bars. Tenor **C major** over Dm7 G7 Cmaj7 Fmaj7 (bars 1–4 of each A, second half of B); **A harmonic minor** over Bm7♭5 E7 Am (bars 5–8 of each A, first half of B, C's first 2 and last 4 bars); **F major** over Am7 D7 | Gm7 C7 in C. Move through the scale making melodies, don't hold one note.
 3. **Chord tones and voice leading** (p.6, every chord stacked 1‑3‑5‑7, E7 with ♭9): one note per chord (roots → 3rds → 5ths → 7ths), then all 4 per bar and inversions, or land on each chord's 3rd approached from a half step below.
