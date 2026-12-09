@@ -18,15 +18,20 @@ Phases 1–5 in detail: [plan/study-plan.md](plan/study-plan.md). They're frozen
 
 ## 🗓️ Daily plan (Phase 0)
 
+**Session 1: reading and melodies**
 1. **Long tones.**
 2. **Essential Elements:** in order (now Ex.23), stop at Ex.39. (Saxophon spielen Band 2 is on hold.)
 3. **Reading Jazz:** the next duet (now Duet 6), as written.
 4. **Band standard melody (main focus):** play the melody from the 557 over a backing track (iReal Pro, Quartet…). Do one band tune after another until every band tune's melody is learned. Listen to a couple of versions first. ✅ melody: *Autumn Leaves*, *All Blues*, *All of Me*. Now: [*Almost Like Being in Love*](tunes/almost-like-being-in-love.md) → next *All the Things You Are*.
-5. **Start improvising, slowly.** Chord tones on *Autumn Leaves* now (one chord at a time) and add more tunes over time. The end goal is to open any standard, read the chords and improvise.
-   - Work on guide tones, chord tones and scale tones, using the techniques in the Playbook, Let's Play Jazz! and Birch *Rhythm Changes Soloing* (Ch.1–4, chord-tone soloing, first), plus chord tones over a drone.
-   - **Analyze each tune:** its form (AABA, ABAC, blues…) and its progressions (ii–V–Is, turnarounds).
 
-**Off the sax:** alternate days, one day ear training (Aebersold *Jazz Ear Training*), the next day jazz theory (BetterSax Harmonic Foundation videos 01–05; for the theory behind the current tunes, dip into Terefenko Ch.1–2 and 6 with Claude) · listening any day.
+**Session 2: improvisation** (earlier in the day if possible, while fresh)
+1. **A few long tones.**
+2. **Chord tones on *Autumn Leaves*** over a backing track, one chord at a time; then improvise using only those notes. Guide book: Birch *Rhythm Changes Soloing* Ch.1–4 (chord-tone soloing), with the Playbook Vol. 1 *Autumn Leaves* lesson for the tune. Also chord tones over a drone.
+3. **Analyze the tune:** its form (AABA, ABAC, blues…) and its progressions (ii–V–Is, turnarounds).
+4. **On theory days:** start with one small theory topic about the current tune, then play it right away (BetterSax Harmonic Foundation videos 01–05, Levine Ch.2 ii–V–I and Ch.17 song form, Terefenko Ch.1–2 and 6 with Claude).
+5. Add tunes from Session 1 once their melody is solid (*All of Me*, then *Almost Like Being in Love*…). The end goal is to open any standard, read the chords and improvise.
+
+**Off the sax:** ear training (Aebersold *Jazz Ear Training*) on the days Session 2 has no theory · listening any day.
 
 **Weekly:** the band, reading from the 557. Until the Bb edition arrives, read tenor a whole step up.
 
