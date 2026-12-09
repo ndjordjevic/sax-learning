@@ -19,6 +19,19 @@ Levels here come from publisher and retailer pages, not deep-reads.
   - Much later: melodic minor/altered, diminished, whole tone, other scales, slash chords, reharmonization.
   - Overlaps Terefenko Ch.6–7 (owned).
   - Skipped instead: Julian Bradley's *Jazz Theory Explained* ebook (jazztutorial.com, $29). It's piano-centred, and most of it is on his free YouTube channel.
+- **The Geoff Simkins Bundle** (The Original UK Jazz Summer School, [link](https://www.theoriginalukjazzsummerschool.com/thegeoffsimkinsbundle); checked 2026-12-09). £80 one-off: 8 videos (8+ hrs) + handouts, "intermediate, any instrument"; Simkins is a saxophonist. Videos:
+  1. Saxophone masterclass: mouthpiece/neck warm-ups, tone, octave key, ear training, "slow improvising", practice away from the horn.
+  2. Listen, Sing & Play: Lester Young's 1956 **solo** (improvisation, not the head) on *Almost Like Being in Love*.
+  3. Practising with and without the instrument.
+  4. Rhythmic language, phrasing & licks (F blues).
+  5. How to learn solos: Konitz on *Billie's Bounce* (also sold alone, £20).
+  6. Learning repertoire: *Solar*.
+  7. Listening session: Lennie Tristano.
+  8. Listening session: Lester Young.
+- **Learn 2 Play Jazz** (Buster Birch, author of the two owned Birch books; [link](https://www.learn2playjazz.com/); checked 2026-12-09).
+  - **Free tier** (sign up yourself): minor pentatonic ebook (Bb parts, all 12 keys, 388 play-alongs; pairs with Birch's *Beginner Jazz Soloing*), free band charts, free video lessons + handouts, Spotify listening playlists by instrument (sax). Worth doing now.
+  - **VIP** £15/month, 14-day free trial. Lesson vault: 70 standards, ≈1 h each, with transcriptions from the original recordings, full band parts and slowed Quartet play-alongs. 22 of the 70 are band tunes; *Almost Like Being in Love* isn't one. Also 4 pathways (1–2 fit now), six-tune set lists, a monthly live Zoom class (muted play-along).
+  - Save the trial for when band-tune improvising starts, then work through the band tunes in one go.
 - **Radley, *The "Real Easy" Ear Training Book*** (Sher). The next ear-training book, if wanted.
 - **The Jazz Standards Playbook Vols. 2–4** (10 tunes each, $29 per volume). Tunes (from the members sales page, checked 2026-12-07; **band tunes in bold**):
   - **Vol. 2:** **There Will Never Be Another You** · **Someday My Prince Will Come** · Tune Up · **Just Friends** · **Take the A Train** · Days of Wine and Roses · Alone Together · Solar · What Is This Thing Called Love? · **The Girl from Ipanema**
