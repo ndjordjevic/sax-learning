@@ -22,7 +22,7 @@ Files: the fake books are in `6 Fake Books/`; the tune-specific files are in `6 
 - **Hal Leonard *Jazz Play-Along*** (owned), both in the band's key (tenor B♭), copied into the tune folder: B♭ part PDF + MP3s (melody + rhythm section, rhythm section only).
   - **Vol. 39 *Jerome Kern***: medium swing, about 3:34, with a written intro; B♭ part is 2 pages.
   - **Vol. 75 *Paul Desmond***: fast swing, about 2:52; B♭ part is 1 page.
-- **Quartet** Vol. 1; Hal Leonard *Easy Jazz Play-Along* Vol. 1 (not owned); **Tomplay** (Ella Fitzgerald arrangement, 2:31, checked 2026-12-09): Easy, Easy/Intermediate, Intermediate and Advanced are in tenor B♭ (= the 557); **Beginner is in tenor C**, so don't use it with the band chart. Not bought.
+- **Quartet** Vol. 1; Hal Leonard *Easy Jazz Play-Along* Vol. 1 (not owned); **Tomplay** (Ella Fitzgerald arrangement, 2:31, checked 2026-12-09): Easy, Easy/Intermediate, Intermediate and Advanced are in tenor B♭ (= the 557); **Beginner is in tenor C**, so don't use it with the band chart. **Easy bought** (2026-12-09): `Band Tunes/All the Things You Are/Tomplay/` (sheet + compact); its form is head in, one solo chorus, head out.
 - **Fujii (YouTube)**, tenor (checked 2026-12-09): one [backing track](https://youtu.be/1vyFldaWPgA) (Take 3) with its [easy solo](https://youtu.be/L6V-tlMEFT4), same key as the band. Two older easy solos, [-1](https://youtu.be/LI67VgYTsr4) and [-2](https://youtu.be/wzV_E3pLY3o), key not checked.
 
 **Practice order:** the steps in [how to learn a standard](../band/how-to-learn-a-standard.md).
