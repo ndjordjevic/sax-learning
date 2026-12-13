@@ -8,7 +8,7 @@ Personal plan for learning jazz on tenor sax, plus a catalog of every book and c
 Advanced beginner on the horn, **just started jazz**. Mainly tenor (Bb), also alto (Eb).
 
 - [ ] **Phase 0** (daily plan + classical warmup): ~~Rubank Elementary~~ ✅ (kept as a 1–2 lesson warmup) · ~~Saxophon spielen Band 1~~ ✅ · Saxophon spielen Band 2 (✅ audio songs 1–5 · ⏸ on hold since 2026-12-07, for EE + Reading Jazz + band tunes). Tick this box once Band 2 is finished.
-- [ ] **Phase 1** (from-zero on-ramp, **in progress**): Reading Jazz D1–6 (✅ D1–5 · 🔄 on Duet 6) · ~~BetterSax Core Essentials~~ ✅ · Essential Elements Ex.1–39 (🔄 on 23) · Harmonic Foundation theory videos 01–05 · Beginner Jazz Soloing Ch.1–8 (⏸ on hold)
+- [ ] **Phase 1** (from-zero on-ramp, **in progress**): Reading Jazz D1–6 (✅ D1–5 · 🔄 on Duet 6) · ~~BetterSax Core Essentials~~ ✅ · Essential Elements Ex.1–39 (🔄 on 23) · Harmonic Foundation theory videos 01–05 · Beginner Jazz Soloing Ch.1–8 (🔄 started 2026-12-09, Session 2)
 - [ ] **Phase 2** (swing reading → first tunes): Reading Jazz D7–19 · Essential Elements Ex.40–82 · Easy Jazz Conception Et.1–3 · O'Neill Ch.10–12, 16–20, 22–23 · Let's Play Jazz! Ch.1–2 (+ read Ch.8) · Beginner Jazz Soloing Ch.10
 - [ ] **Phase 3** (blues + harmony): Let's Play Jazz! Ch.3–4 · BetterSax Blues Foundation (fast review) + Blues Language · Harmonic Foundation drills · Reading Jazz D20–30 · Essential Elements Ex.101–120 · Easy Jazz Conception Et.4–7 · O'Neill Ch.21, 24
 - [ ] **Phase 4** (changes-based playing): BetterSax Magic of Melody I–II + Chord Tone Zone + Melodic Etudes shuffle blues · Essential Elements Ex.83–100 · Let's Play Jazz! Ch.5–7 · Easy Jazz Conception Et.8–15 · O'Neill Ch.25–26 + coda · The Essence of the Blues (easier etudes) · Rhythm Changes Soloing Ch.1–7 · first intermediate books
@@ -26,10 +26,10 @@ Phases 1–5 in detail: [plan/study-plan.md](plan/study-plan.md). They're frozen
 
 **Session 2: improvisation** (earlier in the day if possible, while fresh)
 1. **A few long tones.**
-2. **Chord tones on *Autumn Leaves*** over a backing track, one chord at a time; then improvise using only those notes. Guide book: Birch *Rhythm Changes Soloing* Ch.1–4 (chord-tone soloing), with the Playbook Vol. 1 *Autumn Leaves* lesson for the tune. Also chord tones over a drone.
-3. **Analyze the tune:** its form (AABA, ABAC, blues…) and its progressions (ii–V–Is, turnarounds).
-4. **On theory days:** start with one small theory topic about the current tune, then play it right away (BetterSax Harmonic Foundation videos 01–05, Levine Ch.2 ii–V–I and Ch.17 song form, Terefenko Ch.1–2 and 6 with Claude).
-5. Add tunes from Session 1 once their melody is solid (*All of Me*, then *Almost Like Being in Love*…). The end goal is to open any standard, read the chords and improvise.
+2. **Birch *Beginner Jazz Soloing*** (started 2026-12-09), from Ch.1 in order, with its tenor tracks (pCloud `…/Audio/Tenor Sax Audio Files/`): play by ear one note at a time up to G minor pentatonic, then scale patterns, rhythmic phrasing, question and answer phrases, and soloing over its backings (Ch.7). See how far it goes.
+3. **On theory days:** start with one small theory topic about the current tune, then play it right away (BetterSax Harmonic Foundation videos 01–05, Levine Ch.2 ii–V–I and Ch.17 song form, Terefenko Ch.1–2 and 6 with Claude).
+
+Later, once Birch is done: chord tones on band tunes (Playbook Vol. 1 lessons 1–3, Birch *Rhythm Changes Soloing* Ch.1–4).
 
 **Off the sax:** ear training (Aebersold *Jazz Ear Training*) on the days Session 2 has no theory · listening any day.
 
@@ -37,7 +37,6 @@ Phases 1–5 in detail: [plan/study-plan.md](plan/study-plan.md). They're frozen
 
 **Notes**
 - Reading Jazz: play it as written for now. Add an improvise day once step 4 has given you something to try.
-- Birch *Beginner Jazz Soloing* (pentatonics) is on hold (since 2026-11-21), so the melody and chord/guide tones come first.
 - Workload: 2–3 books a day at most.
 - Reading setup (iPad, MobileSheets, TV, pedal): [library/reading-setup.md](library/reading-setup.md), with the MobileSheets manual link.
 

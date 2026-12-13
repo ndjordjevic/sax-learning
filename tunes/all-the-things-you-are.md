@@ -14,8 +14,9 @@ Files: the fake books are in `6 Fake Books/`; the tune-specific files are in `6 
 **Charts**
 - **557 p.10:** the band chart, concert key. **Bb tenor sheet:** `All the Things You Are - Bb Tenor Sax (from 557 Jazz Standards).pdf` (+ `.mxl`, + `compact` PDF; made 2026-12-09). Built from the MuseScore lead sheet below: transposed up a whole step to tenor B♭ major (written C4–G5), lyrics removed, then checked bar by bar against 557 p.10 and changed to match it: the bar-14 quarter-note triplet, half notes in bars 17, 21 and 30, the last note held into bar 36, the 557's chords in bars 30, 35 and 36, and its bracketed alternatives.
 - **MuseScore community lead sheet** (.mxl + PDF, concert A♭, with lyrics), copied from `Lead Sheets - MuseScore community (band tunes)/`. A **tenor version** (`… Lead Sheet Bb Tenor Sax (MuseScore community, transposed).pdf/.mxl`, + `compact` PDF; made 2026-12-09) keeps its lyrics. Same notes as the 557; differences (tenor): dotted-quarter + eighth rhythms in bars 17, 21 and 30, quarter + two eighths instead of the triplet in bar 14, A♭13 (557 A♭7) in bar 30, B♭6 (557 B♭△7) in bar 35, D7 (557 D7♯9) in the last bar, and no bracketed alternatives. For the band, read the 557 version.
-- **Playbook Vol. 1** (owned) and the ***Standards Workbook*** (owned) both have it.
-- **Levine, *The Jazz Theory Book*** (`3 Theory/Books/`): the standard intro p.426, tunes written on its changes pp.446–449.
+- **Playbook Vol. 1** Study No. 9 (pp.149–167, B♭ edition): pulled out into `Playbook/` with its audio (3 backing mixes; chord map, guide tones and composed-solo demos).
+- ***Standards Workbook*** ("All Things You Could Be", pp.10–18, B♭): pulled out into `Standards Workbook/`.
+- **Levine, *The Jazz Theory Book*** (`3 Theory/Books/`): the standard intro p.426, tunes written on its changes pp.446–449 (concert); those pages are in `Charts & worksheets/`.
 
 **Play-alongs**
 - **iReal Pro** (bought): concert A♭ = tenor B♭.
