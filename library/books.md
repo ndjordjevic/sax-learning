@@ -77,6 +77,18 @@ Which band tune is in which book: the "Other fake books" column of [band reperto
 | **The AB Real Book** (ABRSM, 2003) | Bb (E♭ and C editions exist) | A "starter" real book with 100 tunes, from blues and trad through standards to new British jazz. Each tune has a clean lead sheet, a history note with listening, and an intermediate **arrangement** whose solo section has boxed **guideline pitches** for each chord (a guided first solo). ABRSM jazz exams use it for Grades 4–5 (tenor Grade 4: *Mr P.C.*, *The Sidewinder*, *A Night in Tunisia*, *In a Mellow Tone*, *Corner Pocket*; Grade 5: *Tenor Madness*, *Kelly Blue*, *My Ship*, *What Is This Thing Called Love?*). 3 band tunes. No backing tracks. |
 | Single-tune sheets | Bb | In `Band Tunes/<Tune>/`: tenor lead sheets transposed from the 557; the Hal Leonard *All Blues* tenor score (via MuseScore; watermarked, personal use only); the Tomplay *All Blues* Easy/Intermediate and Very Easy PDFs. Plus the MuseScore community lead-sheet folder. |
 
+## From the SHARED drive (`7 SHARED Drive/`)
+Kept from an old external drive on 2026-12-16. 🔍 **None of these are deep-read yet**, so they have no level or verdict and aren't in the study plan. Deep-read a book before using it.
+
+| Folder | Contents |
+|---|---|
+| `Aebersold Play-Along/` | **Jamey Aebersold Play-A-Long Vols 1–109** (not 100, 107), each `Vol. NNN - <Title>/` with the book PDF (concert-key C section) + audio (rhythm section, no melody). Vol 104 track 3 is a 0-byte file. `Extras/`: free Aebersold handouts (scales, blues progressions, articulation, how to practice), *Jazz Handbook 2*, Galbraith *Guitar Comping*. Which band tune is in which volume: the Aebersold column of [band repertoire](../band/repertoire.md). Beginner volumes: 1 *How to Play Jazz*, 2 *Nothin' but Blues*, 3 *ii–V–I*, 24 *Major & Minor*, 54 *Maiden Voyage*. |
+| `Jazz/` | **Niehaus *Jazz Conception for Saxophone*** Vol 1 Basic, Vol 2 Intermediate, Vol 3 Advanced (Try Publishing; each with audio) · Niehaus *Jazz Improvisation for Saxophone* and *Six Jazz Duets* Vol 1 · **Viola *Technique of the Saxophone*** 1 Scales, 2 Chords, 3 Rhythm (Berklee Press) · Marienthal *Comprehensive Jazz Studies & Exercises* · **Mintzer *15 Easy Jazz, Blues & Funk Etudes*** (Eb edition, no audio) · Bill Bay *Jazz Sax Studies* · Jacob Wise *100 Jazz Etudes* · McNeal *Exercises for the Jazz Musician* · Aebersold *Jazz Handbook* · Allerme *Jazz Attitude* Livre 1 (alto, with audio) · Guest Spot *20 Jazz Greats* (alto, with audio) · *Charlie Parker Omnibook* (Eb) + Parcells *Parker Tune Book* · *New Real Book* Vol 1 (Eb) · DuBoff *200 Songs from the Jazz of the '50s* · Higgins *Giant Steps* etude (tenor). |
+| `Duets/` | La Porta *15 Intermediate Jazz Duets* (Bb/tenor; out of print, CD audio not owned) · *Jazz Sax Duets* (alto, 28-page excerpt of an unidentified 1988 book: *Misty*, *Satin Doll*, *Take the A Train*, *Summertime*, *Girl from Ipanema*, *Speak Low* and more). |
+| `Quartets/` | Sax-quartet arrangements of band tunes: *ATTYA*, *All of Me*, *Blue Bossa*, *How High the Moon/Ornithology*, *Watermelon Man*, *Summertime*, *It Don't Mean a Thing*. |
+| `Trios/` | *Summertime* sax trio (ATB score + parts, SAT). |
+| `Alto Sheets/` | *Black Orpheus* alto arrangement (4 pp.). |
+
 ## Horn and key
 Mainly tenor, so use the Bb/tenor edition when there's a choice; alto material is still usable.
 - **Essential Elements:** use the tenor books (Books 1 and 2) with the tenor audio. The alto PDF reads G7 for a B♭-concert blues, so on tenor it sounds a whole tone off the tracks.

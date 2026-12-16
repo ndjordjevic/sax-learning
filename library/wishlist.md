@@ -52,7 +52,6 @@ Which band tunes each volume has: the Hal Leonard column of [band repertoire](..
 |---|---|---|---|
 | **Reading Key Jazz Rhythms** (Fred Lipsius, Advance Music) | Easy–Int | Tenor/Soprano | 24 etudes for swing phrasing and articulation, each also in a guide-tone version (Schott no307933). |
 | **Let's Speak Jazz!** (Jacobsen, Advance Music) | Easy–Int | Bb/Eb | About 40 pp, conversational approach to improvisation. The predecessor of *Let's Play Jazz!*. |
-| **Lennie Niehaus, Basic Jazz Conception for Saxophone Vol.1** | Easy | Bb | 12 easy exercises + 10 etudes, swing. (No Niehaus book called "Plays the Blues" was found; check the bookmark.) |
 | **Jazz Phrasing for Saxophone 3** (Fishman) | Int | Alto/Tenor | 10 pieces: swing, bebop, bossa. |
 | **Effective Etudes for Jazz** (Carubia/Jarvis, Kendor) | Easy–Int | Tenor | Vol. 1 (Kendor 20693): 18 progressive etudes. Vol. 2 (20712): 20 etudes. |
 | **The II-V-I Progression: 80 Patterns from the Masters of the Saxophone** (Detweiler, Advance Music 2024) | Int | Bb & Eb | Licks from Mobley, Coltrane, Gordon, Rollins + 10 etudes. |
