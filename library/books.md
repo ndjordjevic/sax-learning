@@ -89,6 +89,9 @@ Kept from an old external drive on 2026-12-16. 🔍 **None of these are deep-rea
 | `Trios/` | *Summertime* sax trio (ATB score + parts, SAT). |
 | `Alto Sheets/` | *Black Orpheus* alto arrangement (4 pp.). |
 
+## Software
+Backing-track apps (iReal Pro and **Band-in-a-Box Pro 2023 for Mac**, both bought; Quartet; Tomplay) are described in [band/repertoire.md → Apps for backing tracks](../band/repertoire.md#apps-for-backing-tracks). Band-in-a-Box is the one to use for a book with no audio: type in its chords for a real-player backing track.
+
 ## Horn and key
 Mainly tenor, so use the Bb/tenor edition when there's a choice; alto material is still usable.
 - **Essential Elements:** use the tenor books (Books 1 and 2) with the tenor audio. The alto PDF reads G7 for a B♭-concert blues, so on tenor it sounds a whole tone off the tracks.
