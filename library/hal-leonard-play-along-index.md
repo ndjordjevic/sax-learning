@@ -13,7 +13,7 @@ Exact title matches only, so a tune can hide under another spelling. No exact ma
 | All of Me | 17, 32 |
 | All the Things You Are | 39, 75 |
 | Autumn Leaves | 7, 49 |
-| Black Orpheus | 40 |
+| Black Orpheus | 40 · 23 and 133 as *Manha De Carnival/Carnaval* (133 in another key) |
 | Body and Soul | 4 |
 | Bye Bye Blackbird | 34, 49 |
 | Doxy | 5, 33 |
