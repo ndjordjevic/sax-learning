@@ -10,6 +10,7 @@ Every level here comes from a full deep-read of the PDF (`🔍`), not from publi
 | **Rubank Elementary Method** | ✅ done | Basic scale and technique fluency that the jazz methods take for granted. Revisit 1–2 lessons as a warmup. |
 | **Saxophon spielen, Band 1** | ✅ done | Consolidates reading and tone. |
 | 🔍 **Saxophon spielen, Band 2** (warmup) | ✅ audio songs 1–5 · 🔄 on #6 *Guantanamera* (audio-track order) | Straight continuation of Band 1. **44 pieces in 6 levels; 26 have tenor audio** (demo + play-along, tracks 1–52). The 18 classical/folk pieces without audio are to be reviewed later. Not just a reading book: swing phrasing, pentatonic and blues-scale solos, growl, subtone, fall-offs, bends, and palm keys up to high F♯ (Levels 2–3). |
+| **Tone Routine** (own notes, PDF) | 🔄 every session | Printable copy of [plan/tone-routine.md](../plan/tone-routine.md): 10 every-session tone steps for any sax (soprano setup notes, mouthpiece pitches per horn) built from Rascher's *Top-Tones for the Saxophone* and George Wolfe's soprano exercises (both PDFs in the same folder), plus what to add later. The md is the source; regenerate the PDF when it changes. pCloud `1 Classical Methods & Fundamentals/Tone Routine - Rascher Top-Tones & Wolfe (own notes, 2026).pdf`. |
 
 ## Beginner
 | Book | Type | Sax | Notes |
