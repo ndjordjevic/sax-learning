@@ -48,7 +48,7 @@ Later, once Birch is done: chord tones on band tunes (Playbook Vol. 1 lessons 1â
 | [band/how-to-learn-a-standard.md](band/how-to-learn-a-standard.md) | The 8-step method for a band tune, ear training, and chord-tone ideas for later |
 | [tunes/](tunes/) | One file per tune being learned: progress, material, form |
 | [plan/study-plan.md](plan/study-plan.md) | Phases 1â€“5: every owned resource in order of difficulty |
-| [plan/soprano-tone.md](plan/soprano-tone.md) | Soprano tone routine: every-session steps (Rascher *Top-Tones*, Wolfe) and what to add later |
+| [plan/tone-routine.md](plan/tone-routine.md) | Tone routine for any sax (soprano setup notes included): every-session steps (Rascher *Top-Tones*, Wolfe) and what to add later |
 | [library/books.md](library/books.md) | Owned books by level, with deep-read verdicts; fake books; horn/key notes |
 | [library/courses.md](library/courses.md) | BetterSax Foundations (module by module) and the BetterSax Shed PDFs |
 | [library/reading-setup.md](library/reading-setup.md) | iPad + MobileSheets + TV + BlueTurn pedal: settings that work, where the MobileSheets docs are |
