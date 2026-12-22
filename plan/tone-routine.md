@@ -24,6 +24,21 @@ Dynamics, softest to loudest (Italian: *p* = piano = soft, *f* = forte = loud, *
 10. **Voicing bend.** Finger high F#. Jaw, embouchure and fingers stay still. Bend the pitch down with the oral cavity only, toward G, then bring it back to F#. Smooth, not a jump. Check the low note on the tuner. (High F# down to G is a major 7th; a perfect 4th below high F# is C#.)
 11. **Slow melody.** A tune from the tenor charts (they read the same on soprano; alto uses the Eb charts), middle register, over a drone. Record it; listen for pitch sagging at phrase ends and thin high notes.
 
+## Embouchure muscles (any time)
+
+Off the horn, anywhere (car, desk, TV). Hold each one, then relax and let the blood come back; repeat a few times.
+- **Smile seal.** Lips pressed together, corners pulled back into a smile, then open the teeth as far as you can without the lips coming apart. ([Robert Young](https://www.youtube.com/watch?v=zOQTqH4_TFY); Schmidt's "smiling clown", Silencer booklet p.16)
+- **Plain seal.** The same without the smile: lips pressed, teeth apart. ([Robert Young](https://www.youtube.com/watch?v=zOQTqH4_TFY))
+
+On the horn, practice room only (it looks odd):
+- **Bad smell.** Normal embouchure ("ew"), then lift the top lip off the mouthpiece as if smelling something bad, and still play a normal tone. The corners and the bottom-lip cushion have to make the seal; no sound usually means biting or a flat, not round, embouchure. ([Joshua Heaney](https://www.youtube.com/watch?v=lFlBsBgVBUA); exercise 1 in [Get Your Sax Together](https://www.youtube.com/watch?v=bJwmTEG4e2M))
+
+Two relaxers from the same Get Your Sax Together video; these loosen a clamping embouchure rather than build muscle. Neck and mouthpiece first, then the full horn; afterwards play normally and listen for a rounder, more open sound.
+- **Wolf whistle** (5:16, from Dave Liebman, probably via Allard). Normal embouchure, then slip the thumb and first finger into the corners of the mouth, as if to wolf-whistle, and play through the gaps. If the fingers won't fit, the embouchure is too tight. Play a few notes, take the fingers out, play again.
+- **Upside down** (7:51). Turn the mouthpiece over so the reed is on top. Never put the teeth on the reed: cover both sets of teeth with the lips (double-lip embouchure). Too much top-lip pressure shuts the reed off. Afterwards turn it back and keep that relaxed top lip.
+
+To check: [Sax comprehensive, Embouchure Exercises](https://www.youtube.com/watch?v=WAcFkH0uV6Q) (pencil exercise at 4:52).
+
 ## Add later, when ready
 
 | When | Add |
