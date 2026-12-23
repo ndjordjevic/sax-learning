@@ -33,3 +33,10 @@ Most useful for the standards goal:
 - **Scales You Need for Jazz** (12 scales in all keys), **Major Scales in All 12 Keys**, **Music Theory Cheat Sheet**, **Transposition Guide**.
 - **Play Sax by Ear Cheatsheet** (23 pp), pentatonic patterns and licks with backing tracks, and a blues improv lesson.
 - Later: altissimo charts, Chad LB's chromatic approach notes, and solo transcriptions (*Mo' Better Blues*, Baptiste Herbin on *There Is No Greater Love*).
+
+## Singing Simplified #1 (Steve Glazer, Udemy): owned video course
+[Course page](https://www.udemy.com/course/singing-simplified/). Total-beginner singing course (8 sections, 57 lectures, about 3 h, practice MP3s and a workbook). Lesson list read 2026-12-23; the videos haven't been checked. Use: singing notes for the ear training and breathing in the [tone routine](../plan/tone-routine.md), away from the horn. It doesn't teach recognising intervals or chords (that's Aebersold *Jazz Ear Training*) or check your pitch, so check against the sax or a tuner.
+
+- **First:** section 1 (breathing, warm-ups), section 4 (short "Do Re Mi" scale patterns).
+- **Then:** section 5 (scooped 3rds, 4ths, 5ths, octaves; also try landing straight on the note), section 6 (arpeggios: chord tones), lesson 8.6 (blues scales).
+- **Can skip:** section 7 (consonants and vowels), the rest of section 8 (registers, falsetto, mix voice).

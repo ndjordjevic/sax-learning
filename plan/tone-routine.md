@@ -29,6 +29,14 @@ Dynamics, softest to loudest (Italian: *p* = piano = soft, *f* = forte = loud, *
 Off the horn, anywhere (car, desk, TV). Hold each one, then relax and let the blood come back; repeat a few times.
 - **Smile seal.** Lips pressed together, corners pulled back into a smile, then open the teeth as far as you can without the lips coming apart. ([Robert Young](https://www.youtube.com/watch?v=zOQTqH4_TFY); Schmidt's "smiling clown", Silencer booklet p.16)
 - **Plain seal.** The same without the smile: lips pressed, teeth apart. ([Robert Young](https://www.youtube.com/watch?v=zOQTqH4_TFY))
+- **Clown corners** (Schmidt, Silencer booklet p.16–17). Lips closed but loose, teeth apart. Pull one corner into a small smile, press the muscles together there, hold, release. Then the same with the corner pulled down (sad). Right side, left side, then both together.
+- **"Cheese" / "saaad"** (booklet p.17), once the clown corners are easy. Keep both corners pressed shut and open and close only the middle of the lips: say "cheeeese" smiling, then "saaaad" with the corners down.
+- **Pencil.** Hold a round-ended pencil straight out with the lips only, not touching the teeth. When it droops, rest and try again later. ([Sax Comprehensive](https://www.youtube.com/watch?v=WAcFkH0uV6Q), 4:52)
+- **Q-T.** Squeeze the corners inward as if saying "Q", pull them back out as if saying "T", repeat. The closest of these to playing: corners in makes a fatter bottom-lip cushion and less biting. ([Sax Comprehensive](https://www.youtube.com/watch?v=WAcFkH0uV6Q), 6:05)
+- **Finger push** (booklet p.18). Corners pressed shut, bottom lip tensed and arched slightly forward. Lay a forefinger across it and press down; push back up with the lip as long as you can, rest, repeat.
+- **Mirror check** (booklet p.19). Right: a full, arched bottom lip with the chin pulled down. Wrong: a thin lip stretched across the teeth, which leaves the reed no cushion.
+
+The smile is only a muscle exercise; don't play with the corners pulled back. Skip these before band or a long practice if the lips are tired.
 
 On the horn, practice room only (it looks odd):
 - **Bad smell.** Normal embouchure ("ew"), then lift the top lip off the mouthpiece as if smelling something bad, and still play a normal tone. The corners and the bottom-lip cushion have to make the seal; no sound usually means biting or a flat, not round, embouchure. ([Joshua Heaney](https://www.youtube.com/watch?v=lFlBsBgVBUA); exercise 1 in [Get Your Sax Together](https://www.youtube.com/watch?v=bJwmTEG4e2M))
@@ -37,7 +45,31 @@ Two relaxers from the same Get Your Sax Together video; these loosen a clamping 
 - **Wolf whistle** (5:16, from Dave Liebman, probably via Allard). Normal embouchure, then slip the thumb and first finger into the corners of the mouth, as if to wolf-whistle, and play through the gaps. If the fingers won't fit, the embouchure is too tight. Play a few notes, take the fingers out, play again.
 - **Upside down** (7:51). Turn the mouthpiece over so the reed is on top. Never put the teeth on the reed: cover both sets of teeth with the lips (double-lip embouchure). Too much top-lip pressure shuts the reed off. Afterwards turn it back and keep that relaxed top lip.
 
-To check: [Sax comprehensive, Embouchure Exercises](https://www.youtube.com/watch?v=WAcFkH0uV6Q) (pencil exercise at 4:52).
+## Breathing (any time)
+
+Off the horn, from the Silencer booklet p.19–22. Breathe in low: the belly moves out, shoulders and chest stay still (check in a mirror). Stop if you get dizzy.
+- **Book on belly.** Lie on your back with a book on the belly; watch it rise as you breathe in and sink as you breathe out.
+- **Candle blow.** Breathe in low, then blow out slowly and evenly through a small hole in the middle of the lips, corners firm, as if blowing out a candle.
+- **Belt.** Put a belt around the chest. Keep the belly wall firm and the chest open, and keep pushing the belt outward while you breathe. This is the breath support for playing.
+
+## Tongue (any time)
+
+Spoken, off the horn, from the Silencer booklet p.22–24. The tip of the tongue separates the notes, the middle changes pitch and tone, and the air never stops.
+- **De-de-de.** Say it on one unbroken breath, with a soft "de" rather than a hard "te".
+- **Rhythms.** Sing one long "daaaa" and chop it into a rhythm with the tongue until you run out of breath: the ones on p.24, or the riff of the current tune.
+- **Glides.** "Deee-yaaa", "deee-yooo", "daaa-yeee", moving only the tongue; lips and jaw stay still. The same movement as the voicing bend (step 10).
+
+## Throat (any time)
+
+Off the horn, from the Silencer booklet p.25–26. The aim is to feel the space in the mouth and throat change. Stop if the jaw or throat feels strained.
+- **Big space.** Lips closed, tongue tip pressed behind the top teeth. Open the jaw, then drop the tongue to the floor of the mouth. Remember how big that space feels.
+- **Whispered glides.** "Heee-ooo", "hooo-eee", "haaa-eee" on breath only, two fingers lightly on the Adam's apple to feel it move. "Ooo" feels open, "eee" narrower.
+
+## Sing it (any time)
+
+From the Silencer booklet's ear training, p.26–30: hear it, sing it, check it on the horn. Sing in whatever octave is comfortable. Singing course: [Singing Simplified](../library/courses.md#singing-simplified-1-steve-glazer-udemy-owned-video-course).
+- **Match one note.** Play the first note of your long tones, sing it a few times, then play it again (or look at a tuner). Did you drift?
+- **Sing, then play.** Sing a short piece of the current tune, then play it.
 
 ## Add later, when ready
 

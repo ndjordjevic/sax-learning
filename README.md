@@ -50,7 +50,7 @@ Later, once Birch is done: chord tones on band tunes (Playbook Vol. 1 lessons 1â
 | [plan/study-plan.md](plan/study-plan.md) | Phases 1â€“5: every owned resource in order of difficulty |
 | [plan/tone-routine.md](plan/tone-routine.md) | Tone routine for any sax (soprano setup notes included): every-session steps (Rascher *Top-Tones*, Wolfe) and what to add later |
 | [library/books.md](library/books.md) | Owned books by level, with deep-read verdicts; fake books; horn/key notes |
-| [library/courses.md](library/courses.md) | BetterSax Foundations (module by module) and the BetterSax Shed PDFs |
+| [library/courses.md](library/courses.md) | BetterSax Foundations (module by module), the BetterSax Shed PDFs, and Singing Simplified (Udemy) |
 | [library/reading-setup.md](library/reading-setup.md) | iPad + MobileSheets + TV + BlueTurn pedal: settings that work, where the MobileSheets docs are |
 | [library/wishlist.md](library/wishlist.md) | Bookmarked but not owned: buy ideas, Hal Leonard play-alongs, books |
 | `reports/` | Deep-research reports (standard learning, ear training, melody resources, reading setups) |
