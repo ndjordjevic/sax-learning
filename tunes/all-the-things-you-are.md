@@ -1,4 +1,4 @@
-# All the Things You Are (Kern & Hammerstein; 557 p.10): 🔄 learning (started 2026-12-09)
+# All the Things You Are (Kern & Hammerstein; 557 p.10): ✅ melody learned (2026-12-23)
 
 **Key:** concert A♭ major = **tenor B♭ major** (2 flats). **Form:** A A B A2, 8 + 8 + 8 + 12 bars (36), no pickup. Each A is a chain of ii–V–Is moving through keys; the B is in tenor A major, then E major.
 

@@ -1,4 +1,4 @@
-# Black Orpheus (Manhã de Carnaval; Luiz Bonfá; 557 p.36): ⏭ next
+# Black Orpheus (Manhã de Carnaval; Luiz Bonfá; 557 p.36): ✅ melody learned (2026-12-23)
 
 Material collected 2026-12-17.
 

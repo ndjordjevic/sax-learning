@@ -23,10 +23,10 @@ Tune list from a bandmate's recordings list (2026-11-18). The 557 page numbers a
 | 7      | All Blues                       | ✅ melody   | 3        |          | AB p.13              | 1       | V.Easy ✅ · Easy ✅ · E/I ✅ | MT3 EZ4        | 50 · 81 | ✅ + tenor head | — |
 | 8      | All of Me                       | ✅ melody   | 1 ✅      | ✅        |                      | 1       |                   | JPA128 EZ1     | 95 | ✅              | [BT](https://youtu.be/Ddcdem4AQZ0) [ES](https://youtu.be/vUapYDPYqrg) [OB](https://youtu.be/KxvAyCcLwAI) |
 | 9      | Almost Like Being in Love       | ✅ melody   |          |          | AB p.14              | 1       |                   |                | — | ✅              | alto only (concert E♭; 557: B♭) |
-| 10     | All the Things You Are          | 🔄 learning | 1 ✅      | ✅        |                      | 1       | Easy              | JPA39 JPA75 EZ1 | 43 · 55 · 68 | ✅              | [BT](https://youtu.be/1vyFldaWPgA) [ES](https://youtu.be/L6V-tlMEFT4) |
+| 10     | All the Things You Are          | ✅ melody   | 1 ✅      | ✅        |                      | 1       | Easy              | JPA39 JPA75 EZ1 | 43 · 55 · 68 | ✅              | [BT](https://youtu.be/1vyFldaWPgA) [ES](https://youtu.be/L6V-tlMEFT4) |
 | 21     | Autumn Leaves                   | ✅ melody   | 1 ✅      |          | RBB                  | 1       | Easy ✅            | MT1 JPA128 EZ1 | 44 · 54 · 67 | ✅              | [BT](https://youtu.be/WDV0BYlIelg) [ES](https://youtu.be/osJIgQEZ1OQ) [OB](https://youtu.be/L-ztYMUsuow) |
-| 36     | Black Orpheus                   | ⏭ next      |          | ✅        |                      | 1       | Easy              | JPA40 JPA23 JPA133 (other key) EZ5 | — | ✅              | [BT](https://youtu.be/gsODvwjGla8) [ES](https://youtu.be/c4evx5AZaUg) ⚠️ tenor Em (557: Bm) |
-| 39     | Blues in the Closet             |             |          |          | RB2 p.36             | — (Blues in F, set to A♭) |                   | JPA3           | — | none           | — |
+| 36     | Black Orpheus                   | ✅ melody   |          | ✅        |                      | 1       | Easy              | JPA40 JPA23 JPA133 (other key) EZ5 | — | ✅              | [BT](https://youtu.be/gsODvwjGla8) [ES](https://youtu.be/c4evx5AZaUg) ⚠️ tenor Em (557: Bm) |
+| 39     | Blues in the Closet             | 🔄 learning |          |          | RB2 p.36             | — (Blues in F, set to A♭) |                   | JPA3           | — | none           | — |
 | 40     | Blue Bossa                      |             | 1 ✅      |          |                      | 1       | other             | MT1            | 38 · 54 | ✅              | [BT](https://youtu.be/ao9zcplh6i8) [ES](https://youtu.be/2VEMpQyDZ8U) |
 | 44     | Blue Moon                       |             |          |          | RB2 p.31             | 1       | Easy              |                | 34 · 70 | ✅              | [BT](https://youtu.be/d5o1NQj_9no) [ES](https://youtu.be/cWn4F1nq_7c) |
 | 44     | Blue Monk                       |             |          |          | RBB                  | 1       | Easy              | MT7            | — | ✅              | [BT](https://youtu.be/Ac-Ov9pT5As) [ES](https://youtu.be/6GUs-oABhz0) |
@@ -95,7 +95,7 @@ Tune list from a bandmate's recordings list (2026-11-18). The 557 page numbers a
 | —      | I Wish You Love                 |             | ?        | ?        | ?                    | ?       | ?                 | —              | — | ?              | ? |
 | —      | Sway (Quién Será)               |             | ?        | ?        | ?                    | ?       | ?                 | JPA95          | — | ?              | ? |
 
-**Melody learned:** *Autumn Leaves*, *All Blues*, *All of Me* (2026-12-07), *Almost Like Being in Love* (2026-12-09). **Now:** *All the Things You Are* ([tune file](../tunes/all-the-things-you-are.md)). Then follow the table order: *Black Orpheus* → …, with the Playbook tunes (*Blue Bossa*, *It Could Happen to You*) coming up along the way.
+**Melody learned:** *Autumn Leaves*, *All Blues*, *All of Me* (2026-12-07), *Almost Like Being in Love* (2026-12-09), *All the Things You Are* and *Black Orpheus* (both 2026-12-23). **Now:** *Blues in the Closet* ([tune file](../tunes/blues-in-the-closet.md)). Then follow the table order: *Blue Bossa* → …, with the Playbook tunes (*Blue Bossa*, *It Could Happen to You*) coming up along the way.
 
 ## Apps for backing tracks
 

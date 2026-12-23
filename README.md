@@ -1,6 +1,6 @@
 # 🎷 Jazz & Blues Sax: study plan and library
 
-Personal plan for learning jazz on tenor sax, plus a catalog of every book and course I own or have bookmarked. Levels come from deep-reading the actual PDFs. Last updated: 2026-12-07.
+Personal plan for learning jazz on tenor sax, plus a catalog of every book and course I own or have bookmarked. Levels come from deep-reading the actual PDFs. Last updated: 2026-12-23.
 
 `✅` = owned / done · `🔍` = level checked by a full deep-read · `🔄` = in progress · `⏸` = on hold / skipped.
 
@@ -22,7 +22,7 @@ Phases 1–5 in detail: [plan/study-plan.md](plan/study-plan.md). They're frozen
 1. **Long tones.**
 2. **Essential Elements:** in order (now Ex.23), stop at Ex.39. (Saxophon spielen Band 2 is on hold.)
 3. **Reading Jazz:** the next duet (now Duet 6), as written.
-4. **Band standard melody (main focus):** play the melody from the 557 over a backing track (iReal Pro, Quartet…). Do one band tune after another until every band tune's melody is learned. Listen to a couple of versions first. ✅ melody: *Autumn Leaves*, *All Blues*, *All of Me*, *Almost Like Being in Love*. Now: [*All the Things You Are*](tunes/all-the-things-you-are.md) → next [*Black Orpheus*](tunes/black-orpheus.md).
+4. **Band standard melody (main focus):** play the melody from the 557 over a backing track (iReal Pro, Quartet…). Do one band tune after another until every band tune's melody is learned. Listen to a couple of versions first. ✅ melody: *Autumn Leaves*, *All Blues*, *All of Me*, *Almost Like Being in Love*, *All the Things You Are*, *Black Orpheus*. Now: [*Blues in the Closet*](tunes/blues-in-the-closet.md).
 
 **Session 2: improvisation** (earlier in the day if possible, while fresh)
 1. **A few long tones.**
@@ -44,7 +44,7 @@ Later, once Birch is done: chord tones on band tunes (Playbook Vol. 1 lessons 1�
 
 | File | What's in it |
 |---|---|
-| [band/repertoire.md](band/repertoire.md) | The 70 band tunes: 557 page, status, Playbook/Workbook, and which fake book / backing-track app / lead sheet has each one; the backing-track apps |
+| [band/repertoire.md](band/repertoire.md) | The 75 band tunes: 557 page, status, Playbook/Workbook, and which fake book / backing-track app / lead sheet has each one; the backing-track apps |
 | [band/how-to-learn-a-standard.md](band/how-to-learn-a-standard.md) | The 8-step method for a band tune, ear training, and chord-tone ideas for later |
 | [tunes/](tunes/) | One file per tune being learned: progress, material, form |
 | [plan/study-plan.md](plan/study-plan.md) | Phases 1–5: every owned resource in order of difficulty |
