@@ -71,6 +71,35 @@ From the Silencer booklet's ear training, p.26–30: hear it, sing it, check it 
 - **Match one note.** Play the first note of your long tones, sing it a few times, then play it again (or look at a tuner). Did you drift?
 - **Sing, then play.** Sing a short piece of the current tune, then play it.
 
+## With the Silencer (mouthpiece only)
+
+From the Silencer booklet p.31–42; good for quiet times. Change notes with the tongue and throat, never by squeezing with the lips. From no. 4 on, hear each note first: play it on a keyboard, sing it, then play it on the mouthpiece. No tonguing until no. 15. The Silencer can raise the pitch slightly.
+
+- **Think in vowels:** "ohh" to go down, "eee" to go up.
+- **Small range is enough:** about a fourth down and a whole step up (soprano from C: down to G, up to D). Stop if the throat gets tense.
+- Both tips are from [Saxophone Academy](https://www.youtube.com/watch?v=ldUA5RsBIh0), who also says there is no single "correct" mouthpiece pitch, so the target notes in step 2 of the routine are a reference, not a test.
+
+**Now:**
+
+1. **Find a tone (p.35).** One steady note for a whole breath.
+2. **Find the embouchure (p.36).** Take the mouthpiece out, put it back, get the same note straight away.
+3. **Slide down.** From your steady note, glide down with "ohh", jaw still, only as far as it stays easy (up to a fourth). ([Saxophone Academy](https://www.youtube.com/watch?v=ldUA5RsBIh0), 5:30)
+4. **Neighbour note (p.36).** Down a half step and back, lips still.
+
+**Later, once the half step is easy:**
+
+5. **Three notes down (p.38).** From your highest note, three scale notes going down.
+6. **Add a note (p.38).** When three are easy, a fourth, then a fifth.
+7. **Step by step (p.38).** Play two notes, repeat the second, go one lower, carry on.
+8. **Down and up (p.38).** Three notes down, then back up.
+9. **Bottom to top (p.38).** From your lowest note up to your highest.
+10. **Simple song (p.39, tune on p.29).** A children's song that uses only five notes.
+11. **Thirds (p.40).** Between two notes a third apart.
+12. **Chords (p.40).** Major and minor chords, one note at a time.
+13. **Short melodies (p.41).** The phrases in the book, then any phrase you like.
+14. **Speak the rhythm (p.41–42).** "Da-da-da" and "ta-ta-ta", without the mouthpiece.
+15. **Tongue the rhythm (p.42).** The rhythms in the book on one note, then on two to four notes.
+
 ## Add later, when ready
 
 | When | Add |
