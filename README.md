@@ -44,7 +44,7 @@ Later, once Birch is done: chord tones on band tunes (Playbook Vol. 1 lessons 1â
 
 | File | What's in it |
 |---|---|
-| [band/repertoire.md](band/repertoire.md) | The 77 band tunes: 557 page, status, Playbook/Workbook, and which fake book / backing-track app / lead sheet has each one; the backing-track apps |
+| [band/repertoire.md](band/repertoire.md) | The 76 band tunes: 557 page, status, Playbook/Workbook, and which fake book / backing-track app / lead sheet has each one; the backing-track apps |
 | [band/how-to-learn-a-standard.md](band/how-to-learn-a-standard.md) | The 8-step method for a band tune, ear training, and chord-tone ideas for later |
 | [tunes/](tunes/) | One file per tune being learned: progress, material, form |
 | [plan/study-plan.md](plan/study-plan.md) | Phases 1â€“5: every owned resource in order of difficulty |
